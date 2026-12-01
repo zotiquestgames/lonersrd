@@ -1,6 +1,6 @@
 # Loner: The Path Not Taken
 Roberto Bisceglie
-2026-11-26
+2026-12-01
 
 # Loner: The Path Not Taken
 

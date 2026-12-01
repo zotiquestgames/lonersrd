@@ -1,6 +1,6 @@
 # Loner 4e: Character Emulator
 Roberto Bisceglie
-2026-11-26
+2026-12-01
 
 # Loner 4e: Character Emulator
 
