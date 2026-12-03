@@ -38,11 +38,9 @@ Theme and genre set the rules of the world before a single scene opens: what the
 
 ##### 📌 Example: Theme & Genre in Action
 
-> **Cyberpunk:** *A cyberpunk city under a perpetual storm, where neon-lit corporations wage shadow wars for control over underground data caches. The rich live above the clouds in floating enclaves, while the streets below are ruled by rogue AIs and data smugglers. The genre leans into cyberpunk, but with a supernatural twist: ghosts exist within the network, and forgotten souls haunt corrupted servers.*
->
-> **Medieval Fantasy:** *A world where ancient kingdoms clash over divine relics, and magic is feared as much as it is revered. The protagonist is a disgraced knight seeking redemption, moving through a land torn between prophecy and political intrigue. In Loner, this setting could emphasize honor-bound duels, factional disputes, and moral dilemmas, where every decision shifts the balance of power.*
->
-> **Hard Sci-Fi:** *On a remote colony at the edge of explored space, corporate powers strip the land for profit while rogue scientists stumble upon reality-warping phenomena. The Protagonist, a former researcher turned fugitive, carries knowledge too dangerous to share and too costly to bury. This setting thrives on scarcity, tension, and survival, where every decision edges closer to revelation or oblivion.*
+> - **Cyberpunk:** *A cyberpunk city under a perpetual storm, where neon-lit corporations wage shadow wars for control over underground data caches. The rich live above the clouds in floating enclaves, while the streets below are ruled by rogue AIs and data smugglers. The genre leans into cyberpunk, but with a supernatural twist: ghosts exist within the network, and forgotten souls haunt corrupted servers.*
+> - **Medieval Fantasy:** *A world where ancient kingdoms clash over divine relics, and magic is feared as much as it is revered. The protagonist is a disgraced knight seeking redemption, moving through a land torn between prophecy and political intrigue. In Loner, this setting could emphasize honor-bound duels, factional disputes, and moral dilemmas, where every decision shifts the balance of power.*
+> - **Hard Sci-Fi:** *On a remote colony at the edge of explored space, corporate powers strip the land for profit while rogue scientists stumble upon reality-warping phenomena. The Protagonist, a former researcher turned fugitive, carries knowledge too dangerous to share and too costly to bury. This setting thrives on scarcity, tension, and survival, where every decision edges closer to revelation or oblivion.*
 
 #### 2. A Central Conflict
 
@@ -188,11 +186,9 @@ Every setting choice should carry through into character creation, exploration, 
 
 ##### 📌 Example: Setting Mechanics in Three Genres
 
-> **Fantasy Noir.** The city’s noble houses and criminal underworld struggle for dominance. Oracle question: *"Does House Verdan suspect the Protagonist’s investigation?"* Result: **Yes, but...** They suspect someone, but blame a rival faction instead.
->
-> **Post-Apocalyptic Wasteland.** Radiation storms force settlements to relocate. Oracle question: *"Has the storm made the highway impassable?"* Result: **No, but...** The storm has weakened the bridges, making travel dangerous.
->
-> **Hard Sci-Fi Colony.** Corporate control versus local rebellion. Oracle question: *"Has the resistance intercepted corporate communications?"* Result: **Yes, and...** They find a hidden distress signal, complicating alliances.
+> - **Fantasy Noir.** The city’s noble houses and criminal underworld struggle for dominance. Oracle question: *"Does House Verdan suspect the Protagonist’s investigation?"* Result: **Yes, but...** They suspect someone, but blame a rival faction instead.
+> - **Post-Apocalyptic Wasteland.** Radiation storms force settlements to relocate. Oracle question: *"Has the storm made the highway impassable?"* Result: **No, but...** The storm has weakened the bridges, making travel dangerous.
+> - **Hard Sci-Fi Colony.** Corporate control versus local rebellion. Oracle question: *"Has the resistance intercepted corporate communications?"* Result: **Yes, and...** They find a hidden distress signal, complicating alliances.
 
 ## Character Archetypes & NPCs
 
@@ -405,11 +401,9 @@ Not every location has to be a city, temple, or battlefield:
 
 ##### 📌 Example: Non-Traditional Locations
 
-> **The Choir of Rust** *(Institution)* – A corporation, but also a belief system: a decentralized AI-worshipping cult where members sacrifice their human memories to join the “singing data.” The protagonist doesn’t have to enter a building to visit this place; being noticed by them is enough.
->
-> **The Dreaming Wound** *(State of Mind)* – A shared hallucination that spreads between survivors of the same disaster. Those who enter it see the same burning city, the same faces. Whether the wound is a trauma echo or something that remembers being real, no one agrees. The protagonist doesn’t travel here; they fall asleep in the wrong place.
->
-> **The Contested Shelf** *(Shifting Landscape)* – A stretch of territory that changes hands between three factions every few weeks, too valuable to abandon, too dangerous to hold. Every return visit means different flags on the gates, different rules, different prices for the same information. Reputation here resets on a schedule.
+> - **The Choir of Rust** *(Institution)* – A corporation, but also a belief system: a decentralized AI-worshipping cult where members sacrifice their human memories to join the “singing data.” The protagonist doesn’t have to enter a building to visit this place; being noticed by them is enough.
+> - **The Dreaming Wound** *(State of Mind)* – A shared hallucination that spreads between survivors of the same disaster. Those who enter it see the same burning city, the same faces. Whether the wound is a trauma echo or something that remembers being real, no one agrees. The protagonist doesn’t travel here; they fall asleep in the wrong place.
+> - **The Contested Shelf** *(Shifting Landscape)* – A stretch of territory that changes hands between three factions every few weeks, too valuable to abandon, too dangerous to hold. Every return visit means different flags on the gates, different rules, different prices for the same information. Reputation here resets on a schedule.
 
 ### Creating Story Hooks
 
@@ -554,7 +548,7 @@ Party-based games get emotional depth from the companions. Solo play has to find
 
 ##### 📌 Example: Personal Stakes in Solo Play
 
-In a traditional setting, a rebellion might be a sprawling factional war. In a Loner adaptation, the protagonist is a former revolutionary, hunted by their own allies after refusing to follow orders. Now the rebellion isn’t just a cause: it’s a ghost of their past, one that won’t let them go.
+> In a traditional setting, a rebellion might be a sprawling factional war. In a Loner adaptation, the protagonist is a former revolutionary, hunted by their own allies after refusing to follow orders. Now the rebellion isn’t just a cause: it’s a ghost of their past, one that won’t let them go.
 
 ### Genre Adaptation Matrix
 
@@ -783,7 +777,7 @@ Once you’ve built a few D66 tables, you can:
 - **Modify them with situation-based rules**: Have different interpretations based on where you are (e.g., the same “Lost Traveler” encounter means different things in a desert versus a haunted ruin).  
 - **Build specialized versions**: Create smaller, setting-specific tables that add depth, like “Rumors in the Tavern” or “Corporate Secrets.”
 
-## Appendix: How to Write D66 Tables
+## Appendix A: How to Write D66 Tables
 
 > **Optional module.** Use these templates as starting points for your own D66 tables.
 
@@ -877,7 +871,7 @@ This table can also stand in for the core Twist Table: when the Twist Counter tr
 | **65** | **An alliance that seemed stable collapses.** Example: A group the protagonist relied on fractures, disbands, or turns against one another. |
 | **66** | **A major setback arrives at the worst possible moment.** Example: Reinforcements arrive for the opposition just as the protagonist commits to their plan, raising the cost of success dramatically. |
 
-## Appendix: Remixing D66 Tables for Different Genres
+## Appendix B: Remixing D66 Tables for Different Genres
 
 > **Optional module.** Use these techniques to adapt existing D66 tables to new settings without building from scratch.
 
