@@ -1,6 +1,6 @@
 # Legends of Camelot
 Roberto Bisceglie
-2026-12-01
+2026-12-03
 
 # Legends of Camelot
 

@@ -1,6 +1,6 @@
 # Kwaidan!
 Roberto Bisceglie
-2026-12-01
+2026-12-03
 
 # Kwaidan!
 

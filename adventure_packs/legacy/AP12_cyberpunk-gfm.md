@@ -1,6 +1,6 @@
 # Cyberpunk Adventure Pack
 Roberto Bisceglie
-2026-12-01
+2026-12-03
 
 # Cyberpunk Adventure Pack
 

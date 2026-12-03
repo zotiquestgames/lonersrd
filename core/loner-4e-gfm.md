@@ -1,6 +1,6 @@
 # Loner 4e: Core Rules
 Roberto Bisceglie
-2026-12-01
+2026-12-03
 
 # Loner 4e: Core Rules
 
@@ -1657,13 +1657,6 @@ The Meanwhile scene is the world’s turn.
 > didn’t know she was being targeted. Now the world is already moving
 > around her.
 
-#### Why the Scene Transition Roll?
-
-The roll ensures variety: not every scene needs to be action-packed or
-slow-paced. A *Meanwhile* result keeps the world moving during the
-Protagonist’s offstage moments and introduces developments you may not
-have planned.
-
 ![](../diagrams/05_scene_transition.png)
 
 ### Challenge Tracks (Optional)
@@ -1959,23 +1952,20 @@ define how it starts when you begin playing.
 
 #### 📌 Example: Generating an Adventure
 
-**Rolls:**
-
-- **Setting:** *Sword and Sorcery Adventure* (roll: 4-6)
-- **Tone:** *Eerie and Paranormal* (roll: 6-1)
-- **Things:** *Vast Empires* (roll: 6-4), *Different Factions* (roll:
-  6-3)
-- **Opposition:** *Sinister Organizations* (roll: 2-3)
-- **Actions:** *Seek* (roll: 2-2), *Uncover* (roll: 2-6)
-
+> **Rolls:**
+>
+> - **Setting:** *Sword and Sorcery Adventure* (roll: 4-6)
+> - **Tone:** *Eerie and Paranormal* (roll: 6-1)
+> - **Things:** *Vast Empires* (roll: 6-4), *Different Factions* (roll:
+>   6-3)
+> - **Opposition:** *Sinister Organizations* (roll: 2-3)
+> - **Actions:** *Seek* (roll: 2-2), *Uncover* (roll: 2-6)
+>
 > The story takes place in a **mystical land of vast, crumbling
 > empires**, where hidden factions maneuver for power in the shadows.
 > The Protagonist, a wandering mage, is on a quest to seek out ancient
 > knowledge, but in doing so will uncover the truth about a sinister
 > organization pulling the strings of history.
-
-Use the Adventure Maker as a starting point, then shape the story as you
-play.
 
 #### Table 1: Settings
 
@@ -2432,18 +2422,18 @@ factors; on a tie, the skill factor decides.
 
 ##### 📌 Example
 
-**Scenario:** Zahra is trying to force open a corporate lab door while
-being pursued by security.
-
-**Question:** *“Can Zahra force the lock?”*
-
-- Relevant Skill Absent → **No**
-- Unfavorable Circumstances (reinforced, high-security door) → **No,
-  but…**
-- Lack of Resources (basic tools, no advanced device) → **No, and…**
-
-**Final Decision: No, and…**
-
+> **Scenario:** Zahra is trying to force open a corporate lab door while
+> being pursued by security.
+>
+> **Question:** *“Can Zahra force the lock?”*
+>
+> - Relevant Skill Absent → **No**
+> - Unfavorable Circumstances (reinforced, high-security door) → **No,
+>   but…**
+> - Lack of Resources (basic tools, no advanced device) → **No, and…**
+>
+> **Final Decision: No, and…**
+>
 > Zahra fails to force the lock, and security drones activate, detecting
 > her presence.
 
@@ -2588,12 +2578,16 @@ it. No means stay.
 - **Doubles on Oracle Roll** → +1 Twist Counter. *(Does not apply during
   Harm & Luck conflicts.)*
 - **At 3, a Twist occurs!** Roll **2d6**:
-  - 1: **A third party** → Appears
-  - 2: **The Protagonist** → Alters location
-  - 3: **An encounter** → Helps the Protagonist
-  - 4: **A physical event** → Hinders the Protagonist
-  - 5: **An emotional event** → Changes the goal
-  - 6: **An object** → Ends the scene
+
+| D6  | Subject            | Action                  |
+|-----|--------------------|-------------------------|
+| 1   | A third party      | Appears                 |
+| 2   | The Protagonist    | Alters the location     |
+| 3   | An encounter       | Helps the Protagonist   |
+| 4   | A physical event   | Hinders the Protagonist |
+| 5   | An emotional event | Changes the goal        |
+| 6   | An object          | Ends the scene          |
+
 - **Twist Intensity**: If the scene has been building pressure,
   interpret the result at its most disruptive. If it’s been clean, it’s
   a shift, not a collapse.
