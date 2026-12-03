@@ -60,7 +60,7 @@ Fictional positioning is the principle that what your character can attempt depe
 
 A character tagged *Skilled Locksmith* can try the door. A character tagged *Afraid of Heights* faces a real obstacle on a rooftop, not just a narrative flavour. A *Grizzled Soldier* might read military formations at a glance; the same character probably cannot talk their way past a corporate checkpoint without a relevant social skill. Tags and the scene's established facts are both inputs. Both matter before the dice come out.
 
-## What Drives Loner: The Design Principles
+## What Drives Loner
 
 ### Minimalism and Portability
 
@@ -949,11 +949,11 @@ Think of Leverage as narrative momentum: a moment where everything went your way
 
 The clearest signal is Goal resolution: the protagonist achieves their goal, fails in a way that makes it impossible, or arrives at a place where the goal no longer reflects who they are. Any of these is a valid ending. A goal that was achieved feels complete. A goal that became impossible leaves a protagonist changed by the attempt. A goal that was abandoned or transformed marks someone who learned something more important than what they originally wanted.
 
-Other signals are subtler. The Nemesis has been faced, one way or another, and the relationship is resolved. The character sheet has shifted so far from its starting state that the protagonist who began the campaign and the one you are playing now are barely recognizable as the same person. The story has answered the question it was asking, not necessarily cleanly, but completely enough that adding more would be adding noise.
+Other signals are subtler. The Nemesis has been faced, one way or another, and the relationship is resolved. The character sheet has shifted so far from its starting state that the protagonist who began the campaign and the one you are playing now are barely recognizable as the same person. The story has answered its question well enough that more would only be noise.
 
-When you feel one of these signals, close the campaign in a final scene. Frame it the same way you frame any scene: where is the protagonist, who is present, and what happens here. Answer the Goal tag one last time: achieved, abandoned, or transformed. Note what has changed on the sheet since the first session. A campaign that ends with a crossed-out skill, a rewritten frailty, and a different Goal than it started with has told a story.
+When you feel one of these signals, close the campaign in a final scene. Frame it the same way you frame any scene: where is the protagonist, who is present, and what happens here. Answer the Goal tag one last time: achieved, abandoned, or transformed. Then compare the sheet with the first session: what changed is the story you told.
 
-Not every campaign reaches a conclusion. Some stop mid-stride: a player loses interest, life intervenes, the story runs out of steam. This is not failure. A character sheet frozen mid-campaign is itself a record: here is who this person was becoming, and here is where they stopped. That is also a kind of ending.
+Not every campaign reaches a conclusion. Some stop mid-stride, and that is not failure: a sheet frozen mid-campaign records who this person was becoming and where they stopped. That is also a kind of ending.
 
 ## Advanced Concepts and Customization
 
@@ -1054,11 +1054,11 @@ Some players are here for introspection, others for conflict, others for buildin
 
 Switching genres changes the tags, the setting logic, the questions worth asking. The Oracle itself doesn't move.
 
-Fantasy hands the Oracle to fate or divine will, and a *Dragon Slayer* or *Mage's Apprentice* to the sheet. Science fiction hands it to an AI or a networked intelligence, and swaps in *Starship Pilot* or *Cybernetic Enhancements*. In horror, the Oracle seeds ominous presence and the Twist Counter is let to build slowly toward *Paranormal Sensitivity* or *Survivor Instincts* paying off. A period piece grounds *Court Etiquette* or *Swordsmanship* in real historical pressure instead of inventing new stakes. Mystery and noir push the Oracle toward discovery: *Observant Detective* or *Black Market Ties* exist to be the tag that finally reads the clue right.
+In fantasy the Oracle speaks for fate; in science fiction, for a networked intelligence; in horror it lets the Twist Counter build slowly; in mystery it leans toward discovery.
 
 The tags change with the genre. The oracle mechanic underneath them never does, which is the actual test of whether a system is portable rather than just claiming to be.
 
-## Appendix A: How Loner Happened
+## Appendix: How Loner Happened
 
 It was the summer of 2019, and I wanted to bring my friends (some of them had never played RPGs before) into a small campaign. For a few years we'd been playing Escape Room board games, but one of us was pregnant, so it wasn't really practical to go out and play them in person anymore.
 
