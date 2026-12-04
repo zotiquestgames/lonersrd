@@ -30,6 +30,8 @@ None of these mechanics are mandatory. If the Oracle gives you a result that mak
 
 This is not a replacement for *Loner*'s core rules. Everything in this guide is **optional**. You bolt it on when you want action to feel more cinematic. The core Oracle, the tag system, the minimalist approach: all of it stays exactly the same.
 
+This guide is written for *Loner* fourth edition. It assumes the core procedures for framing and closing scenes, the Scene Transition, the Twist Counter, and Harm & Luck as the core rules present them. Where this book touches the fourth edition's optional modules (Challenge Tracks, Leverage, and the Status Track), it says how they fit together; see *Using the Optional Modules* at the end of the Action Points chapter.
+
 It's also not a detailed tactical combat system. If you want grid-based positioning and turn order and armor class calculations, this isn't your book. This is about **narrative action**, where the story moves fast, the stakes are high, and physics is negotiable.
 
 Finally, it's not about group play. These rules are designed for solo storytelling. Some elements could be adapted for groups, but we're not going there.
@@ -192,15 +194,15 @@ You get **3 Action Points per conflict**. They don't refresh during a conflict; 
 
 #### **Option 1: Gain Advantage (1 AP)**
 
-Spend 1 AP to add an extra Chance die to your next Oracle roll.
+Spend 1 AP to push your next Oracle roll one step in your favor.
 
-Instead of rolling 1 Chance die and 1 Risk die, you roll 2 Chance dice and 1 Risk die (then keep the highest Chance die). This shifts the odds in your favor without guaranteeing success.
+On a neutral roll, instead of rolling 1 Chance die and 1 Risk die, you roll 2 Chance dice and 1 Risk die (then keep the highest Chance die). On a roll with Disadvantage, the AP offsets a negative tag instead. This shifts the odds in your favor without guaranteeing success.
 
 **When to use this:** You want better odds on something important. You're about to roll for a crucial stunt, a negotiation, or avoiding a trap. The 50/50 isn't good enough; you need the edge.
 
-**Tag Cap interaction:** The core rules cap the dice pool at 2 Chance dice or 2 Risk dice maximum, regardless of how many tags apply. If you already have Advantage from tags (already rolling 2 Chance, 1 Risk), spending 1 AP for Advantage adds nothing. In that case, use the AP to cancel an active Disadvantage instead: the AP spend neutralizes one source of Disadvantage rather than adding a die. If no Disadvantage is active either, save the AP.
+**How it counts:** The AP spend works like one more positive tag. Count it with every other tag that applies, net the positives against the negatives as the core rules do, and roll the result: Advantage, Disadvantage, or Neutral. The cap still holds: you never roll more than two Chance or two Risk Dice. If you already have Advantage from tags, the AP adds nothing; save it. If you have Disadvantage from a single negative tag, the AP cancels it and you roll Neutral. If two or more negative tags stand against you, one AP offsets only one of them.
 
-**Example:** Zahra is attempting to hack a security terminal with an alarm system. She asks the Oracle: *"Do I get past the security before it alerts?"* The situation is tough (Disadvantage from unfamiliar system), but she spends 1 AP for Advantage. She rolls 2 Chance dice and 1 Risk die (keeping highest Chance). This balances out the Disadvantage, giving her better odds.
+**Example:** Zahra is attempting to hack a security terminal with an alarm system. She asks the Oracle: *"Do I get past the security before it alerts?"* She has no hacking skill, and the task demands real expertise: one negative tag, so she would roll with Disadvantage. She spends 1 AP. The AP cancels the negative tag, and she rolls Neutral: 1 Chance Die and 1 Risk Die. Not great odds, but no longer stacked against her.
 
 #### **Option 2: Cancel a Failure (1 AP)**
 
@@ -210,7 +212,7 @@ You asked the Oracle a yes/no question, it came up "No" (or "No, but..." or "No,
 
 **When to use this:** You're desperate. A failure here has major consequences, and you're burning a resource to fight fate. Or you weren't ready for the outcome and need a second chance to process the scene.
 
-**Important:** This isn't "cancel the consequence." You're rerolling the Oracle itself. If the new roll is still "No," that's your answer now. You committed.
+**Important:** This isn't "cancel the consequence." You're rerolling the Oracle itself. If the new roll is still "No," that's your answer now. You committed. The reroll is a normal roll in every way: use the same Advantage or Disadvantage, and if it comes up doubles outside a Harm & Luck conflict, add 1 to the Twist Counter as usual.
 
 **Example:** Zahra is attempting a rooftop jump between buildings in heavy rain. The Oracle says "No, and..." (she misses the jump and falls). Zahra spends 1 AP to reroll: *"Do I make the jump?"* New roll: "Yes, but..." (she makes it, but her hand slips on the landing). Much better.
 
@@ -236,21 +238,21 @@ Spend 1 AP, describe what you're attempting, and roll the Oracle.
 
 That cost is **yours to narrate**. Examples:
 
-* You gain a **new Frailty** (*Exhausted*, *Wounded*, *Noticed by Enemies*).
+* You gain a **condition tag** (*Exhausted*, *Wounded*, *Noticed by Enemies*).
 * You **burn a Tag** temporarily (*that cool skill is strained and unreliable now*).
 * **Circumstances escalate** (*the guards go on high alert*, *your cover is compromised*, *the building starts collapsing*).
 
-**How to choose the cost:** If the attempt risks your body or identity, take a Frailty. If it strains a specific capability you relied on, burn a Tag. If the act itself changes the world around you, escalate circumstances. When in doubt, escalate; it keeps the story moving.
+**How to choose the cost:** If the attempt risks your body or identity, take a condition tag. If it strains a specific capability you relied on, burn a Tag. If the act itself changes the world around you, escalate circumstances. When in doubt, escalate; it keeps the story moving.
 
-**Do the Impossible vs. Stunts:** A Stunt is a creative action you describe with flair; it doesn't cost AP, and any action can be a Stunt. Do the Impossible is an AP spend that grants you the right to *roll* for something the narrative would otherwise automatically deny. You can combine them: describe a Stunt and spend 1 AP to attempt it as an impossible act. When you do, both the stunt's Oracle roll and the AP's narrative cost apply.
+**Do the Impossible vs. Stunts:** A Stunt is a creative action you describe with flair; it doesn't cost AP, and any action can be a Stunt. Do the Impossible is an AP spend that grants you the right to *roll* for something the narrative would otherwise automatically deny. In the core rules, when the fiction has already settled an outcome, there is nothing to roll for; Do the Impossible is the one way to put a settled "no" back in the Oracle's hands. You can combine them: describe a Stunt and spend 1 AP to attempt it as an impossible act. When you do, both the stunt's Oracle roll and the AP's narrative cost apply.
 
 **When to use this:** When you want to be the action hero. When you want that cinematic moment. When the story *needs* the impossible attempt, even if it might fail.
 
-**Example:** Zahra is pinned by enemy fire. She wants to grab, against all odds, a pendant off a table across the room without getting shot. The situation is hopeless, but she spends 1 AP to attempt the impossible. She rolls against the Oracle. Success? She gets the pendant, but she takes a hit (Frailty: *Bleeding*). Failure? She doesn't get the pendant and gets hit worse (*Wounded* becomes *Severely Wounded*). Either way, the attempt itself carries cost.
+**Example:** Zahra is pinned by enemy fire. She wants to grab, against all odds, a pendant off a table across the room without getting shot. The situation is hopeless, but she spends 1 AP to attempt the impossible. She rolls against the Oracle. Success? She gets the pendant, but she takes a hit (condition tag: *Bleeding*). Failure? She doesn't get the pendant and gets hit worse (condition tag: *Wounded*). Either way, the attempt itself carries cost.
 
 ### Push Yourself: Recovery Once Per Adventure
 
-Once per adventure, you can spend your **Push Yourself** moment to recover 3 Action Points in the middle of a conflict. An adventure is a single story arc: one mission, one job, one investigation. When in doubt, treat it as one session of play. If an arc spans multiple sessions, Push Yourself resets at the start of each new session.
+Once per adventure, you can spend your **Push Yourself** moment to recover 3 Action Points in the middle of a conflict. An adventure is a single story arc: one mission, one job, one investigation. It ends when the core rules say an adventure ends (see *When the Adventure Ends*), not when you stop for the night: if an arc spans several sessions, you still have one Push Yourself for the whole arc. It comes back when the next adventure begins.
 
 But it's not free. When you Push Yourself, you choose **one** of these consequences:
 
@@ -258,7 +260,7 @@ But it's not free. When you Push Yourself, you choose **one** of these consequen
 
 Something genuinely bad happens. Not a minor complication; something with real narrative weight.
 
-You're caught off-guard and take damage (gain a permanent Trait). You trigger a trap that wasn't supposed to be there. An NPC betrays you. An entire group of enemies arrives. The building collapses around you.
+You're caught off-guard and take a lasting hit (gain a condition tag that stays until the fiction lets it heal). You trigger a trap that wasn't supposed to be there. An NPC betrays you. An entire group of enemies arrives. The building collapses around you.
 
 After choosing this consequence, you reset to 3 AP and can continue the conflict.
 
@@ -284,7 +286,7 @@ You reset to 3 AP, but now you're playing on hard mode.
 
 If taking a serious consequence is worth it, you take it. If burning a tag costs you more than the AP gains you, you accept losing the conflict. If escalating the situation makes the fight unwinnable, you have to ask: is getting those AP worth it?
 
-That's the tension. That's the tension: choosing when to go all-in and what you're willing to sacrifice.
+That's the tension: choosing when to go all-in and what you're willing to sacrifice.
 
 ### Examples: Spending Action Points in Play
 
@@ -310,7 +312,7 @@ Or...
 
 > "I wait until the guard is distracted, then I run straight at him, vault over his desk, and do a forward roll into the server room while he's still processing what's happening."
 
-She rolls: Chance (4), Risk (3). Result: "Yes, but..." (she succeeds, but the guard sees her; consequence).
+She rolls: Chance (3), Risk (2). Result: "Yes, but..." (Chance is higher and both dice are 3 or lower: she succeeds, but the guard sees her; consequence).
 
 Then she spends 1 AP to avoid the consequence: the guard's radio is broken, or he hesitates, or something else prevents the alarm. She's in the server room, clean, but she's used 2 AP and a consequence-avoidance.
 
@@ -318,15 +320,15 @@ Then she spends 1 AP to avoid the consequence: the guard's radio is broken, or h
 
 Zahra is fighting a skilled opponent. They've traded blows for several rounds. Zahra's hurt (has taken Luck damage), and her opponent still looks strong.
 
-She's on her third round of the fight. She has only 1 AP left (she spent 2 in earlier moments). The Oracle determines that her opponent is about to land a serious hit.
+She's on her third round of the fight. She has only 1 AP left (she spent 2 in earlier moments). Her opponent is winding up a serious blow, and her next question is whether she can get clear of it.
 
 She could accept it: take the Luck loss, and keep fighting. Or she could get creative:
 
-**Option (Do the Impossible with Push Yourself):** *"I throw sand in his eyes, grab the chandelier above us, and swing across the room while he's blinded, getting distance and repositioning."*
+**Option (Do the Impossible, then Push Yourself):** *"I throw sand in his eyes, grab the chandelier above us, and swing across the room while he's blinded, getting distance and repositioning."*
 
-The Oracle determines this needs a roll. She rolls: Chance (2), Risk (5). Result: "No, and..." (not only does it fail, but he anticipates her move and closes the distance faster).
+She spends her last AP to Do the Impossible and asks: *"Do I blind him and swing clear?"* She rolls: Chance (4), Risk (5). Result: "No, and..." (Risk is higher and both dice are 4 or higher: not only does it fail, but he anticipates her move and closes the distance faster).
 
-But this "Do the Impossible" moment hits her hard. She decides to trigger **Push Yourself**:
+She is out of AP, and the impossible attempt still costs her. She decides to trigger **Push Yourself**:
 
 She chooses **Escalate the Situation:** His reinforcements arrive just as her distraction fails. Now she's facing three opponents instead of one.
 
@@ -340,17 +342,17 @@ She sees an opportunity: a rope hanging from a canopy, a vendor's stall to jump 
 
 She describes a stunt: *"I grab the rope, swing over the vendor stall, and drop behind the fountain. The angle means he loses sight of me for a moment."*
 
-Oracle roll for the stunt: Chance (4), Risk (4). Result: "Yes, but..." (she does it, but she lands hard; consequence: minor injury).
+Oracle roll for the stunt: Chance (4), Risk (4). Doubles: "Yes, but..." and +1 to the Twist Counter (she does it, but she lands hard; consequence: minor injury).
 
 She could accept the consequence, or spend 1 AP to avoid it. She spends 1 AP (now at 1 AP remaining). She's further ahead, no injury, but her AP is almost gone.
 
 ### Action Points: Quick Reference
 
-![](../../docs/diagrams/cinematic_ap_spending.png)
+![](diagrams/cinematic_ap_spending.png)
 
 | Action                | Cost            | What It Does                                                           |
 |-----------------------|-----------------|------------------------------------------------------------------------|
-| **Gain Advantage**    | 1 AP            | Roll 2 Chance dice, 1 Risk die; keep highest Chance                    |
+| **Gain Advantage**    | 1 AP            | Counts as one more positive tag; net with the others, cap still holds  |
 | **Cancel a Failure**  | 1 AP            | Reroll a "No" result on the same Oracle question                       |
 | **Avoid Consequence** | 1 AP            | Erase a narrative complication from a success/failure                  |
 | **Do the Impossible** | 1 AP            | Roll for something that should auto-fail; pay narrative cost           |
@@ -372,6 +374,16 @@ And because you only have 3 per conflict, every AP matters. You can't spam them.
 
 That's the constraint that makes every AP spend a real decision.
 
+### Using the Optional Modules
+
+The fourth edition of *Loner* adds three optional modules. Action Points work alongside all of them.
+
+**Leverage.** Leverage and Action Points are separate resources. A banked Leverage and an AP spend can both apply to the same moment, with two limits. First, Advantage never stacks past the cap: if Leverage already gives you Advantage, an AP spent for Advantage adds nothing. Second, a result can be softened only once: if you spend Leverage to turn a No into a No, but..., you cannot then also spend AP to reroll it, and if you reroll with AP, the new result stands and Leverage cannot change it. A Push Yourself that escalates the situation does not count as a Twist; your Leverage survives it.
+
+**Challenge Tracks.** If you use Cancel a Failure on the roll that closes a Challenge Track scene, the rerolled result is the one you mirror on the track. Avoid a Consequence erases a complication in the fiction; it never erases or adds a box.
+
+**Status Track.** Action Points never fill or clear a Status Track box. A box fills only when a conflict ends with the Protagonist at 0 Luck and the defeat leaves a lasting mark, as in the core rules. The condition tags you take from Do the Impossible or Push Yourself are separate from the track: they are ordinary tags that clear when the fiction allows.
+
 ## Conflict Resolution Methods
 
 A conflict in *Loner* can be resolved in many ways. The level of detail, the systems you use, and the pacing all depend on **what the scene needs**.
@@ -379,6 +391,8 @@ A conflict in *Loner* can be resolved in many ways. The level of detail, the sys
 This chapter gives you a decision tree for choosing the right approach.
 
 ### The Five Resolution Methods
+
+The core rules give three ways to resolve a conflict: a single Yes/No question, a series of Yes/No questions on key actions, and Harm & Luck. This book keeps all three and adds two: Stunt-Based resolution and the Hybrid.
 
 #### **Method 1: Single Oracle Question (Lightning Fast)**
 
@@ -394,7 +408,7 @@ Oracle rolls. You get a yes/no (with modifiers). Scene resolved. Move on.
 
 #### **Method 2: Action-by-Action (Moderate Detail)**
 
-Instead of one big question, break the conflict into **individual actions**. Each action is its own Oracle roll.
+This is the core rules' *Resolving Conflicts by Key Actions*. Instead of one big question, break the conflict into **individual actions**. Each action is its own Oracle roll.
 
 You describe what you do. You roll. The Oracle answers. Your opponent (or circumstance) reacts. You describe your next action. Repeat until the conflict reaches a natural end.
 
@@ -406,13 +420,15 @@ You describe what you do. You roll. The Oracle answers. Your opponent (or circum
 
 *"I kick him toward the stairs."* Oracle: No, but... (He resists, but I gain position)
 
-*"I move toward the exit."* Oracle: Yes, and... (I reach the door and spot a second guard approaching)
+*"I move toward the exit."* Oracle: Yes, and... (I reach the door, and the corridor beyond is clear all the way to the stairwell)
 
 Each action is a question. Each roll informs the next. The scene unfolds dynamically.
 
 #### **Method 3: Harm & Luck Tracking (Extended, Detailed)**
 
 You're tracking **Luck loss**. Both you and your opponent have 6 Luck. Whoever reaches 0 loses the conflict.
+
+Ask every question from the Protagonist's point of view, as the core rules require: *"Do I land the hit?"*, *"Do I dodge the blow?"*, *"Do I break free?"* A success deals damage to the opponent; a failure deals damage to the Protagonist. The Oracle never speaks for the opponent directly: when the opponent attacks, ask whether the Protagonist avoids or resists it.
 
 Each Oracle roll determines how much Luck damage happens:
 
@@ -423,13 +439,15 @@ Each Oracle roll determines how much Luck damage happens:
 * **No...** = Take 2 Luck damage
 * **No, and...** = Take 3 Luck damage
 
-You continue rolling until one combatant reaches 0 Luck. The conflict ends, and you interpret what reaching 0 means (captured, knocked out, forced to retreat, etc.).
+You continue rolling until one combatant reaches 0 Luck, one side withdraws, or the opposition dissolves. The conflict ends, and you interpret what that means (captured, knocked out, forced to retreat, etc.). Luck resets to 6 when the conflict ends, for everyone.
 
-**Setting enemy Luck:** All enemies start at 6 Luck, same as the protagonist. Threat level comes from tags, not pool size. A minion with no relevant tags means most of your rolls have Advantage; a boss with strong tags means most of yours have Disadvantage. The pool is the same. The difficulty isn't.
+The Twist Counter does not apply during Harm & Luck conflicts: doubles still read as *Yes, but...*, but they add nothing to the counter. Tension builds through Luck loss instead.
 
-**Multiple enemies:** Treat a group of similar enemies as one unit sharing a single 6-Luck pool. Treat named or distinct enemies as individual combatants. You decide which enemy your actions target; enemies act as a unit against you.
+**Setting enemy Luck:** All enemies start at 6 Luck, same as the protagonist, and a returning enemy starts every new conflict at 6 again. Threat level comes from tags, not pool size. A minion with no relevant tags means most of your rolls have Advantage; a boss with strong tags means most of yours have Disadvantage. The pool is the same. The difficulty isn't.
 
-**Boss phases (optional):** For final antagonists or named enemies who shouldn't fall in a single exchange, use phases. When the boss reaches 0 Luck, they don't fall — they escalate. Reset their Luck to 6 and add or intensify one of their tags to reflect the new phase (*Cornered and Desperate*, *Revealing True Power*, *Calling Reinforcements*). Each phase makes the fight harder. Use 2–3 phases for a climactic confrontation; one phase for a strong named rival.
+**Multiple enemies:** Follow the core rules. Treat a group of similar enemies as a single entity with a shared Concept, a single 6-Luck pool, and a Frailty tied to their numbers. Give separate Luck pools only to opponents who matter to the story: named characters, faction leaders, rivals with their own tags and goals. You decide which enemy your actions target.
+
+**Boss phases (optional):** For final antagonists or named enemies who shouldn't fall in a single exchange, use phases. This is the one exception this book makes to the core rule that Luck resets only when a conflict begins and ends. When the boss reaches 0 Luck, they don't fall: they escalate. Reset their Luck to 6 and add or intensify one of their tags to reflect the new phase (*Cornered and Desperate*, *Revealing True Power*, *Calling Reinforcements*). Each phase makes the fight harder. Use 2–3 phases for a climactic confrontation; one phase for a strong named rival.
 
 **When to use:** The fight is central to the scene. There's real danger and attrition. You want to feel the danger mount as both sides take damage. The opponent is a true threat.
 
@@ -441,7 +459,7 @@ Zahra: 6 Luck / Rival: 6 Luck
 
 *"Do I land a solid hit?"* Oracle: Yes, but... (I hit, but he anticipated and counters) → Zahra deals 1 damage (Rival now 5)
 
-*"Does his counterattack connect?"* Oracle: Yes, and... (hits hard and presses advantage) → Zahra takes 3 damage (Zahra now 3)
+*"Do I block his counterattack?"* Oracle: No, and... (he hits hard and presses his advantage) → Zahra takes 3 damage (Zahra now 3)
 
 The fight escalates. Every round, Luck ticks down. The tension builds because both sides are getting hurt.
 
@@ -474,19 +492,7 @@ Each phase uses the method that fits.
 
 ### Making the Choice: A Decision Tree
 
-![](../../docs/diagrams/cinematic_conflict_resolution.png)
-
-```
-Is the conflict brief or obviously one-sided?
-├─ YES → Use Single Oracle Question
-└─ NO → Is the conflict the focus of this scene?
-    ├─ NO → Use Single Oracle Question
-    └─ YES → Is it cinematic action with stunts?
-        ├─ YES → Use Stunt-Based (with Harm & Luck)
-        └─ NO → Does it need detailed tracking?
-            ├─ YES → Use Harm & Luck Tracking
-            └─ NO → Use Action-by-Action
-```
+![](diagrams/cinematic_conflict_resolution.png)
 
 ### Combining Methods: Action Points + Harm & Luck
 
@@ -519,6 +525,10 @@ Reaching 0 Luck doesn't automatically mean death. It means **the conflict is dec
 
 The **Oracle and narrative** determine the exact consequence.
 
+**Withdrawing:** You can always break off before 0 Luck, and it is never free. The fiction sets the price: a condition tag, lost ground, a pursuer on your heels, an opponent who now knows your face. The reset restores Luck, never position.
+
+**Lasting harm:** If a defeat should leave a mark beyond the scene, give it a condition tag (*Injured*, *Shaken*, *Compromised*). If you use the core rules' optional Status Track, fill its next box instead.
+
 ### Quick Decision Guide
 
 | Conflict Type               | Best Method            | Why                                 |
@@ -549,7 +559,7 @@ If it succeeds, something good happens: you gain advantage, bypass an obstacle, 
 
 **3. It requires an Oracle roll.**
 
-You always roll to determine if the stunt works. No auto-success. The Oracle decides.
+A stunt is only a stunt when its outcome is genuinely uncertain, so you roll to find out whether it works. If the fiction has already settled the outcome, the core rules apply: when it obviously works, it simply happens; when it obviously can't, it can only be attempted with Do the Impossible.
 
 **4. Success grants narrative benefit beyond normal success.**
 
@@ -575,10 +585,10 @@ The description doesn't affect the roll (the Oracle doesn't care how cool it is)
 Based on your tags and the situation, does the stunt have Advantage or Disadvantage?
 
 * **Advantage:** You have a relevant tag, the environment helps, or you've set it up well.
-* **Disadvantage:** The situation opposes you, you lack relevant tags, or you're improvising.
+* **Disadvantage:** The situation opposes you, or the stunt demands real expertise and you lack a relevant Skill.
 * **Neutral:** Even stakes.
 
-Remember: you can spend 1 AP to gain Advantage if you want to shift the odds.
+Net the tags as the core rules do: positives and negatives cancel, and the cap is two dice of either type. Remember: you can spend 1 AP as one more positive tag if you want to shift the odds.
 
 #### **Step 3: Roll the Oracle**
 
@@ -591,34 +601,34 @@ Roll 1 Chance die, 1 Risk die (adjust for Advantage/Disadvantage).
 **"Yes, and..."**
 Your stunt succeeds spectacularly. You accomplish the goal and gain **extra advantage**. You disarm your opponent *and* position yourself for a follow-up. You escape *and* steal something valuable. You impress the NPC *and* they offer help.
 
-Cost: None (beyond spending AP if you used it).
+Cost: None (beyond spending AP if you used it). In Harm & Luck, deal 3 Luck damage.
 
 **"Yes..."**
 Your stunt works exactly as described. You achieve the goal cleanly.
 
-Cost: None (beyond spending AP).
+Cost: None (beyond spending AP). In Harm & Luck, deal 2 Luck damage.
 
 **"Yes, but..."**
 Your stunt succeeds, but with a complication. You cross the gap, but you're wounded. You dodge the attack, but you're off-balance. You distract the guard, but he calls for backup.
 
-Cost: You can spend 1 AP to avoid the consequence, or accept it as part of the success.
+Cost: You can spend 1 AP to avoid the consequence, or accept it as part of the success. In Harm & Luck, deal 1 Luck damage. Doubles also read as *Yes, but...*; outside Harm & Luck, they add 1 to the Twist Counter.
 
 **"No, but..."**
 Your stunt fails, but something positive happens anyway. You can't disarm him, but you do create distance. You fall, but you grab a ledge. You're detected, but you spot an alternate route.
 
-Cost: You can pivot to the positive outcome or accept a failure. Take 1 Luck damage.
+Cost: You can pivot to the positive outcome or accept a failure. In Harm & Luck, take 1 Luck damage.
 
 **"No..."**
 Your stunt fails cleanly. What you attempted doesn't work.
 
-Cost: Take 2 Luck damage.
+Cost: In Harm & Luck, take 2 Luck damage.
 
 **"No, and..."**
 Your stunt fails spectacularly. Not only does it not work; things get worse. You fail to dodge and get hit hard. You slip and fall. You trigger an alarm. Your cover is blown.
 
-Cost: Take 3 Luck damage, and the situation escalates.
+Cost: The situation escalates. In Harm & Luck, also take 3 Luck damage.
 
-**Note on Luck damage:** These values align with the Harm & Luck damage table in Chapter 3. When you're using Harm & Luck tracking and Stunts together, which is the default for extended cinematic conflicts, use these values consistently. When resolving a stunt without Harm & Luck tracking (narrative-only resolution), treat Luck loss as a narrative consequence: take the damage as described, but interpret it as narrative setback rather than tracking it toward 0.
+**Note on Luck damage:** These values are the core Harm & Luck damage table. Use them when you resolve stunts inside a Harm & Luck conflict, which is the default for extended cinematic conflicts. Outside Harm & Luck, Luck is not tracked: read the result as a narrative outcome and turn any lasting harm into a condition tag.
 
 ### Stunt Examples Across Genres
 
@@ -664,7 +674,7 @@ But they're also **rewarding**. Success feels earned, and failure feels dramatic
 
 This is why stunts are perfect for cinematic action. They're not "optimized"; they're **ambitious**. You're doing something cool that carries genuine risk.
 
-**If you want guaranteed success**, don't describe a stunt. Use the standard Oracle roll. Ask a normal question. Stunts are for when you want to **take a chance on something awesome**.
+**If you want a plain result**, don't describe a stunt. Ask a normal question and roll. Stunts are for when you want to **take a chance on something awesome**.
 
 ### Failed Stunts and Consequences
 
@@ -672,13 +682,13 @@ When a stunt fails, something should change in the scene.
 
 Don't let failure be boring. Make it **dramatic**.
 
-**"No" failure:** You fail to disarm him. Now he's in position to attack. (Cost: lose Luck)
+**"No" failure:** You fail to disarm him. Now he's in position to attack. (In Harm & Luck: take 2 Luck damage)
 
-**"No, and..." failure:** You fail to disarm him *and* he counterattacks hard. (Cost: lose 2-3 Luck)
+**"No, and..." failure:** You fail to disarm him *and* he counterattacks hard. (In Harm & Luck: take 3 Luck damage)
 
-**Escalation failure:** You attempt a risky stunt in front of guards. It fails. They open fire. (Cost: Luck loss + new obstacle)
+**Escalation failure:** You attempt a risky stunt in front of guards. It fails. They open fire. (Luck loss if you are tracking it, plus a new obstacle)
 
-The failure itself becomes the next scene.
+The failure itself drives what happens next. A failure that only closes a door stalls the story; ask what it changes, not just what it blocks. If the path closes entirely, use the core rules for Dead Ends.
 
 ### Stunt vs. Regular Action
 
@@ -688,11 +698,11 @@ The failure itself becomes the next scene.
 
 **Stunt:** *"I feint left, roll right, and come up under his guard with an upward slash while spinning to avoid his parry."* Oracle decides, but success grants narrative advantage.
 
-The **description** elevates it to a stunt. The **risk and reward** are higher. Failure hurts more, but success feels better.
+The **description** elevates it to a stunt. The dice and the Luck damage are the same; what changes is what the result has to deliver. A successful stunt earns the extra narrative edge, and a failed one fails as visibly as it was described.
 
 ### The Stunt Framework at a Glance
 
-![](../../docs/diagrams/cinematic_stunt_framework.png)
+![](diagrams/cinematic_stunt_framework.png)
 
 ### Quick Stunt Checklist
 
@@ -721,6 +731,8 @@ The pursuer closes in. You need to gain distance, find an obstacle, or use the e
 
 Ask the Oracle: *"Can I [evasion action] and gain distance?"*
 
+As everywhere in *Loner*, phrase each chase question so that *Yes, and...* is the best outcome for the Protagonist.
+
 Examples:
 
 * *"Can I cut through the market and lose them in the crowd?"*
@@ -731,27 +743,27 @@ Examples:
 
 **No/but/and:** You don't gain distance, but something changes (an obstacle appears, they get closer, the environment shifts).
 
-#### **Question 2: Do They Close In?**
+#### **Question 2: Do I Stay Ahead?**
 
-The pursuer is trying to catch you. They're using their own skills and advantages.
+The pursuer is trying to catch you. They're using their own skills and advantages, and their tags count against you when you net Advantage and Disadvantage. Ask about their move from your side: do you avoid or outpace it?
 
-Ask the Oracle: *"Do they [pursuit action] and catch me?"*
+Ask the Oracle: *"Do I [counter to their pursuit] and stay ahead?"*
 
 Examples:
 
-* *"Do they anticipate my route and cut me off?"*
-* *"Do they signal reinforcements to block my path?"*
-* *"Do they maintain pace despite the obstacles?"*
+* *"Do I change route before they can cut me off?"*
+* *"Do I get past the block before their reinforcements arrive?"*
+* *"Do I keep my lead despite the obstacles?"*
 
-**Yes:** They close in. Things get desperate.
+**Yes:** They fall back. You're gaining ground.
 
-**No:** They fall back. You're gaining ground.
+**No:** They close in. Things get desperate.
 
 #### **Question 3: Do I Escape / Get Caught?**
 
 The final moment. One last push.
 
-Ask the Oracle: *"Do I [final action] and escape?"* or *"Do they catch me?"*
+Ask the Oracle: *"Do I [final action] and escape?"*
 
 **Yes:** You escape. Freedom.
 
@@ -765,7 +777,7 @@ Add complications to make chases cinematic:
 
 #### **Environmental Hazards**
 
-*"Can I jump this gap?"* / *"Does the bridge collapse as I cross?"* / *"Can I navigate the rooftops in heavy rain?"*
+*"Can I jump this gap?"* / *"Does the bridge hold as I cross?"* / *"Can I navigate the rooftops in heavy rain?"*
 
 The environment is an active opponent, not just scenery.
 
@@ -795,7 +807,7 @@ Zahra is spotted by guards. She runs. They pursue.
 
 **Q1:** *"Can I use the rooftops to get distance?"* Oracle: Yes, but... (I gain distance, but I'm visible to snipers)
 
-**Q2:** *"Do the snipers track me and get a clear shot?"* Oracle: No, but... (they miss, but they call in coordinates)
+**Q2:** *"Do I stay out of the snipers' sights?"* Oracle: Yes, but... (they miss, but they call in coordinates)
 
 **Q3:** *"Can I reach the safe house before reinforcements arrive?"* Oracle: Yes, and... (I get there, and I spot an extra exit I didn't know about)
 
@@ -817,7 +829,7 @@ Zahra is fleeing with stolen goods. Bounty hunters are chasing her.
 
 **Q1:** *"Can I use the market crowd to lose them?"* Oracle: Yes (I blend in and get distance)
 
-**Q2:** *"Do they spot me again?"* Oracle: No, but... (they don't spot me, but a dog starts barking at me, drawing attention)
+**Q2:** *"Do I stay out of sight?"* Oracle: Yes, but... (they don't spot me, but a dog starts barking at me, drawing attention)
 
 **Q3:** *"Can I make it to my contact's shop?"* Oracle: Yes, and... (I make it, and the contact helps me hide)
 
@@ -837,32 +849,37 @@ Example: Zahra is down to 1 AP. The Oracle says she's being cornered. She pushes
 
 ### Optional: Loose Distance Tracking
 
-If you want slightly more structure without full tactical mechanics, track **distance** loosely:
+If you want slightly more structure without full tactical mechanics, track **distance** loosely on four steps:
 
-* **Distant:** They're far behind. You have breathing room.
-* **Close:** They're behind you, but you have options.
 * **Caught:** They've got you. Unless you do something dramatic, you're caught.
+* **Close:** They're behind you, but you have options. Most chases start here.
+* **Distant:** They're far behind. You have breathing room.
+* **Clear:** You've lost them. The chase is over.
 
-Each Oracle roll moves the distance:
+Each Oracle roll moves the distance. The steps follow the core rules' Challenge Track table, so the two read the same way:
 
-* **Yes:** Distance increases (you're pulling away)
-* **Yes, but:** Distance stays the same (stalemate)
-* **No:** Distance decreases (they're gaining)
-* **No, and:** Distance decreases significantly (they're right on you)
+| Oracle Result     | Distance                                   |
+|-------------------|--------------------------------------------|
+| Yes, and...       | Two steps toward Clear                     |
+| Yes / Yes, but... | One step toward Clear                      |
+| No, but...        | No change (stalemate, with a silver lining) |
+| No / No, and...   | One step toward Caught                     |
 
-When distance reaches "Caught," the chase ends. Unless you use an AP for "Do the Impossible" and escalate, you're captured.
+A *but...* or *and...* still adds its complication or bonus in the fiction; on *No, and...* the pursuers gain ground and something else goes wrong.
+
+When distance reaches "Clear," you escape. When it reaches "Caught," the chase ends: unless you use an AP for "Do the Impossible" and escalate, you're captured.
 
 **AP and the Distance Track:** Spending 1 AP for Advantage on a chase roll shifts distance one step in your favor regardless of the Oracle result; you gain ground even on a "No." This differs from how Advantage works in fights (where it improves the roll's probability but doesn't guarantee an outcome). The difference is intentional: chases resolve in 2–3 rolls instead of many, so a probabilistic bonus would rarely matter. The guaranteed step keeps AP meaningful at chase tempo. Spending 1 AP for Do the Impossible immediately moves distance to Distant, but you must pay the narrative cost and still roll to see if further complications arise.
 
 ### Chase Quick Reference
 
-![](../../docs/diagrams/cinematic_chase_framework.png)
+![](diagrams/cinematic_chase_framework.png)
 
 | Question                  | Purpose                                      |
 |---------------------------|----------------------------------------------|
 | Can I gain distance?      | You act. Do you escape the immediate threat? |
-| Do they close in?         | They act. Are they catching up?              |
-| Do I escape / get caught? | Final moment. What's the outcome?            |
+| Do I stay ahead?          | They act. Do you keep your lead?             |
+| Do I escape?              | Final moment. What's the outcome?            |
 
 ## Momentum & Pacing
 
@@ -884,19 +901,29 @@ Momentum has these qualities:
 
 **4. Choice.** Momentum isn't about railroading. It's about the protagonist making choices that *propel them forward*, even if the direction surprises them.
 
+### Scene Transition and Intensity
+
+The core rules already give *Loner* a pacing engine: at the end of every scene you roll the **Scene Transition** (1–3 Dramatic Scene, 4–5 Quiet Scene, 6 Meanwhile). The tools in this chapter sit on top of that roll; they never replace it.
+
+* A **Dramatic Scene** opens at Medium or High intensity. Choose High when the fiction is already under pressure (the antagonist has moved, the Protagonist is cornered or hurt), Medium otherwise.
+* A **Quiet Scene** opens at Low intensity.
+* A **Meanwhile** scene has no intensity of its own. Follow the core procedure; the next scene you play with the Protagonist takes its intensity from what the opposition just did.
+
+Within a scene, intensity can still shift. When a Quiet Scene tips toward urgency, the core rules call that a turning point: close the scene and open a Dramatic Scene from there.
+
 ### Twist Counter as Automatic Pacing Engine
 
-Remember the **Twist Counter**? Every time you roll doubles, you add 1 to the counter. At 3, a Twist occurs and resets the counter.
+Remember the **Twist Counter**? Every time you roll doubles, you add 1 to the counter. At 3, a Twist occurs and resets the counter. The core rules' **Twist Intensity** already tells you to read the pressure in the fiction before you interpret a Twist; the intensity tiers below are a way to keep that pressure on the page.
 
 **Note:** The Twist Counter does not apply during Harm & Luck conflicts. In extended fights tracked by Luck loss, intensity is driven by attrition, not the Twist Counter. This pacing engine applies to all other scenes.
 
-Let the Twist Counter determine how intensity shifts between scenes automatically:
+Let the Twist set the intensity of the current scene from the moment it fires:
 
-* A Twist that fires during a **High**-intensity scene escalates: the next scene begins at High intensity. Things don't calm down; they compound.
-* A Twist that fires during a **Low**-intensity scene locks in the quiet: the next scene also begins at Low. The story is breathing, and the Twist deepens that rather than disrupting it.
-* A Twist during a **Medium** scene pushes to High. The buildup breaks open.
+* A Twist during a **High**-intensity scene lands hard, as Twist Intensity says: read it at its most disruptive. The scene stays High.
+* A Twist during a **Medium** scene pushes it to High. The buildup breaks open.
+* A Twist during a **Low**-intensity scene is a shift, not a collapse. The scene stays Low unless the Twist tips it toward urgency; then it is a turning point, and you close it and open a Dramatic Scene.
 
-You don't need to decide what the Twist means for pacing; the intensity tier at the moment it fires tells you.
+The next scene still comes from the Scene Transition roll.
 
 ### Optional: Intensity Tracking
 
@@ -906,13 +933,13 @@ If you want explicit control over momentum, track **scene intensity**:
 * **Medium** = Light action, tension, minor conflicts
 * **High** = Major action, high stakes, extended conflicts
 
-At the start of each scene, establish the intensity. Then, let your Oracle rolls and choices guide how intensity shifts:
+At the start of each scene, establish the intensity from the Scene Transition, as above. Then, let your Oracle rolls and choices guide how intensity shifts:
 
 * **Success ("Yes")** can maintain or increase intensity.
 * **Failure ("No")** often escalates intensity (things get worse).
 * A new **Twist** shifts intensity according to the rules above.
 
-**Hard rule:** After three consecutive High scenes, the next scene must be Low or Medium. No exceptions. Action without contrast becomes noise; the intensity stops registering.
+**Hard rule:** After three consecutive High scenes, the next scene cannot open at High. If the Scene Transition gives you a Dramatic Scene, open it at Medium. Action without contrast becomes noise; the intensity stops registering.
 
 ### Pacing Guidelines
 
@@ -943,6 +970,8 @@ An **action arc** is a sequence of related scenes building toward a confrontatio
 
 Example: Zahra's infiltration of the facility
 
+The intensity of each scene below comes from its Scene Transition roll and from what the fiction is pressing on.
+
 **Scene 1 (Setup):** Zahra approaches the building. [Low momentum]
 
 **Scene 2 (Inciting Incident):** She's spotted by a patrol. [Medium momentum]
@@ -957,7 +986,7 @@ Example: Zahra's infiltration of the facility
 
 **Scene 7 (Decompression):** She meets her contact and processes what happened. [Low momentum, sets up next arc]
 
-Each scene builds on the last. Momentum rises, peaks, and falls naturally.
+Each scene builds on the last. Momentum rises, peaks, and falls naturally. If the Scene Transition gives you a Quiet Scene in the middle of the escalation, take it: the pressure lifts for a moment, and the next Dramatic Scene hits harder.
 
 ### When to Break Momentum (And Why)
 
@@ -980,11 +1009,11 @@ A healthy session follows this rhythm:
 3. **Reflection**: A quiet moment to process. Zahra tends her wounds. She mourns a loss. She plans the next move.
 4. **Next Action**: Momentum builds again. The protagonist moves forward into the next challenge.
 
-Repeat this cycle 3-4 times per session. Each cycle should escalate slightly in stakes.
+Repeat this cycle 3-4 times per session. Each cycle should escalate slightly in stakes. The Scene Transition decides when the Reflection beat comes; when a Quiet Scene arrives, use it for that beat.
 
 ### The Action Cycle
 
-![](../../docs/diagrams/cinematic_action_cycle.png)
+![](diagrams/cinematic_action_cycle.png)
 
 ### Quick Momentum Checklist
 
@@ -1056,7 +1085,7 @@ Remember: **Skills aren't bonuses.** They grant narrative permission. You don't 
 
 ### Frailties That Matter in Action
 
-A frailty should create **interesting obstacles**, not just penalties.
+A frailty should create **interesting obstacles**, not just penalties. As in the core rules, its effect depends on the fiction: the same frailty that hinders in one scene may help in another. *Protective of Innocents* costs you a clean escape, but it may also earn you a bystander's help.
 
 ✅ *"Haunted by a Past Betrayal"* – Complicates relationships, doesn't directly hurt combat
 
@@ -1118,11 +1147,14 @@ This character thrives on creative stunts and last-minute solutions.
 
 ### Evolution Through Action
 
-Tags **change as you play**.
+Tags **change as you play**, but they don't accumulate. As the core rules put it, a sheet with many tags doesn't play richer than one with six well-chosen tags, and the evolution of a tag is the story reshaping the character, not a build becoming more capable.
 
-After a major stunt succeeds, you might evolve a skill: *"Free Runner"* becomes *"Legendary Free Runner"* or *"Free Runner (But at a Cost)"*.
+During an adventure, what action leaves on your character is usually a condition tag or a relationship tag. At the end of the adventure, use the core rules' Post-Game Character Growth to rewrite what the action changed:
 
-After a frailty comes into play, you might refine it: *"Addicted to Adrenaline"* becomes *"Addicted to Adrenaline (Which Led to Betrayal)"*.
+* A skill can shift its meaning: after a chase that went wrong, *"Free Runner"* might become *"Free Runner Who Never Looks Back"*.
+* A frailty can sharpen: *"Addicted to Adrenaline"* might become *"Addicted to Adrenaline, and It Cost Me a Friend"*.
+
+Rewrite rather than upgrade. *"Legendary Free Runner"* describes the legend the character might become; the sheet describes who they are now.
 
 Let your character grow through action.
 
@@ -1334,11 +1366,11 @@ Cinematic action looks different depending on the genre. This chapter shows how 
 
 ### Action Points Cheat Sheet
 
-**3 per conflict, unrefreshing.**
+**3 per conflict, unrefreshing.** Push Yourself: once per adventure.
 
 **Spending Options:**
 
-* **Gain Advantage (1 AP):** Roll 2 Chance, 1 Risk die; keep highest Chance
+* **Gain Advantage (1 AP):** Counts as one more positive tag; net it with the others (cap: 2 dice of a type)
 * **Cancel Failure (1 AP):** Reroll an Oracle "No"
 * **Avoid Consequence (1 AP):** Erase a complication from success/failure
 * **Do the Impossible (1 AP):** Attempt something impossible; pay narrative cost
@@ -1363,22 +1395,19 @@ Choose ONE: Serious Consequence / Burn a Tag / Escalate Situation → Recover 3 
 ### Chase Quick Resolution
 
 **Q1:** Can I gain distance?
-**Q2:** Do they close in?
-**Q3:** Do I escape / get caught?
+**Q2:** Do I stay ahead?
+**Q3:** Do I escape?
 
-### Conflict Resolution Decision Tree
+### Choosing a Resolution Method
 
-```
-Brief/one-sided?
-├─ YES → Single Oracle Question
-└─ NO → Is it the focus?
-    ├─ NO → Single Oracle Question
-    └─ YES → Cinematic stunts?
-        ├─ YES → Stunt-Based
-        └─ NO → Extended fight?
-            ├─ YES → Harm & Luck
-            └─ NO → Action-by-Action
-```
+Ask these questions in order and stop at the first Yes:
+
+1. Is the conflict brief or one-sided? Use a **Single Oracle Question**.
+2. Is the conflict not the focus of the scene? Use a **Single Oracle Question**.
+3. Is it cinematic action with stunts? Use **Stunt-Based** resolution.
+4. Does it need detailed tracking? Use **Harm & Luck**.
+
+If every answer is No, use **Action-by-Action**.
 
 ### Momentum Intensity Track
 
@@ -1420,8 +1449,8 @@ Oracle: No, but... (He sees me, but I'm already running)
 *"Can I use the hallways to lose him?"*
 Oracle: Yes, and... (I get distance AND I spot the data room)
 
-*"Do reinforcements cut me off?"*
-Oracle: No, but... (They don't, but alarms start blaring)
+*"Do I get clear before reinforcements cut me off?"*
+Oracle: Yes, but... (I get clear, but alarms start blaring)
 
 *"Can I reach the data room and escape?"*
 Oracle: Yes, but... (I grab the drive, but guards are behind me)
@@ -1431,22 +1460,22 @@ Oracle: Yes, but... (I grab the drive, but guards are behind me)
 Zahra (6 Luck) vs. Two Guards (treated as one unit, 6 Luck shared)
 
 *"Do I attack while they're not expecting it?"*
-Oracle: Yes, and... → Zahra deals 3 damage (Guards: 1 Luck left)
+Oracle: Yes, and... → Zahra deals 3 damage (Guards: 3 Luck left)
 
-*"Do they try to tackle me?"*
-Oracle: Yes → Zahra takes 2 damage (Zahra: 4 Luck)
+*"Do I slip their tackle?"*
+Oracle: No → Zahra takes 2 damage (Zahra: 4 Luck)
 
 Zahra needs to break past them entirely, not just land a hit, but vault completely through two trained guards while carrying a data drive. That's not plausible through skill alone: she spends 1 AP (Do the Impossible) and describes a Stunt: *"I plant my foot on the nearer guard's knee, use him as a springboard, flip over both of them, and land running."*
 Oracle: Yes, but... (she clears them, but takes a hit on the way through)
-AP narrative cost: Zahra gains the Frailty *Wounded*.
-She accepts both the consequence and the cost; she's through, but bleeding.
+AP narrative cost: Zahra gains the condition tag *Wounded*.
+She accepts both the consequence and the cost; she's through, but bleeding. Breaking past them ends the fight as a withdrawal under the core rules: she leaves before either side reaches 0 Luck, and the price is the wound and two guards who now know her face.
 
 #### **Phase 4: Escape (Single Question)**
 
 *"Do I make it out with the drive?"*
 Oracle: Yes → Zahra escapes with the objective
 
-**Scene Complete.** Momentum drops. Next scene is quiet (recovery, decompression).
+**Scene Complete.** The goal is resolved, so the scene closes. Zahra notes the outcome and rolls the Scene Transition: a Quiet Scene would give her the recovery she needs; a Dramatic Scene means the facility's response follows her out.
 
 ## License
 

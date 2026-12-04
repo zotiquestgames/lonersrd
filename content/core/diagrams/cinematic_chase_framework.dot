@@ -7,9 +7,9 @@ digraph cinematic_chase_framework {
     node [shape="rect", fontname="Permanent Marker", fontsize=12];
     edge [fontname="Permanent Marker", fontsize=12];
 
-    q1 [label="Q1: CAN YOU\nGET AWAY?"];
-    q2 [label="Q2: DO THEY\nCLOSE IN?"];
-    q3 [label="Q3: ESCAPE\nOR CAUGHT?"];
+    q1 [label="Q1: CAN I\nGAIN DISTANCE?"];
+    q2 [label="Q2: DO I\nSTAY AHEAD?"];
+    q3 [label="Q3: DO I\nESCAPE?"];
 
     ahead    [label="AHEAD\nChase continues"];
     closer   [label="CLOSER\nThings get\ndesperate"];
@@ -22,8 +22,8 @@ digraph cinematic_chase_framework {
     q1 -> complication [label="No, but"];
     q1 -> q2          [label="No"];
     ahead -> q2;
-    q2 -> closer      [label="Yes"];
-    q2 -> q3          [label="No"];
+    q2 -> q3          [label="Yes"];
+    q2 -> closer      [label="No"];
     closer -> q3;
     q3 -> escape      [label="Yes"];
     q3 -> caught      [label="No"];
