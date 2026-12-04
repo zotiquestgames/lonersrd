@@ -1,6 +1,6 @@
 # Loner: Pulp Heroes
 Roberto Bisceglie
-2026-12-03
+2026-12-04
 
 # Loner: Pulp Heroes
 
