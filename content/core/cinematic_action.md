@@ -202,7 +202,9 @@ On a neutral roll, instead of rolling 1 Chance die and 1 Risk die, you roll 2 Ch
 
 **How it counts:** The AP spend works like one more positive tag. Count it with every other tag that applies, net the positives against the negatives as the core rules do, and roll the result: Advantage, Disadvantage, or Neutral. The cap still holds: you never roll more than two Chance or two Risk Dice. If you already have Advantage from tags, the AP adds nothing; save it. If you have Disadvantage from a single negative tag, the AP cancels it and you roll Neutral. If two or more negative tags stand against you, one AP offsets only one of them.
 
-**Example:** Zahra is attempting to hack a security terminal with an alarm system. She asks the Oracle: *"Do I get past the security before it alerts?"* She has no hacking skill, and the task demands real expertise: one negative tag, so she would roll with Disadvantage. She spends 1 AP. The AP cancels the negative tag, and she rolls Neutral: 1 Chance Die and 1 Risk Die. Not great odds, but no longer stacked against her.
+##### 📌 Example:
+
+> Zahra is attempting to hack a security terminal with an alarm system. She asks the Oracle: *"Do I get past the security before it alerts?"* She has no hacking skill, and the task demands real expertise: one negative tag, so she would roll with Disadvantage. She spends 1 AP. The AP cancels the negative tag, and she rolls Neutral: 1 Chance Die and 1 Risk Die. Not great odds, but no longer stacked against her.
 
 #### **Option 2: Cancel a Failure (1 AP)**
 
@@ -214,7 +216,9 @@ You asked the Oracle a yes/no question, it came up "No" (or "No, but..." or "No,
 
 **Important:** This isn't "cancel the consequence." You're rerolling the Oracle itself. If the new roll is still "No," that's your answer now. You committed. The reroll is a normal roll in every way: use the same Advantage or Disadvantage, and if it comes up doubles outside a Harm & Luck conflict, add 1 to the Twist Counter as usual.
 
-**Example:** Zahra is attempting a rooftop jump between buildings in heavy rain. The Oracle says "No, and..." (she misses the jump and falls). Zahra spends 1 AP to reroll: *"Do I make the jump?"* New roll: "Yes, but..." (she makes it, but her hand slips on the landing). Much better.
+##### 📌 Example:
+
+> Zahra is attempting a rooftop jump between buildings in heavy rain. The Oracle says "No, and..." (she misses the jump and falls). Zahra spends 1 AP to reroll: *"Do I make the jump?"* New roll: "Yes, but..." (she makes it, but her hand slips on the landing). Much better.
 
 #### **Option 3: Avoid a Consequence (1 AP)**
 
@@ -224,7 +228,9 @@ You succeeded (or failed), and as part of the resolution, a complication emerged
 
 **When to use this:** The consequence is worse than losing. You'd rather accept the base success/failure than deal with the new problem it creates.
 
-**Example:** Zahra escapes a building complex (success!), but her escape route is blocked by security (consequence). She spends 1 AP to avoid the consequence: the guards don't show up, or they're distracted, or she finds an alternate route. She escapes clean.
+##### 📌 Example:
+
+> Zahra escapes a building complex (success!), but her escape route is blocked by security (consequence). She spends 1 AP to avoid the consequence: the guards don't show up, or they're distracted, or she finds an alternate route. She escapes clean.
 
 #### **Option 4: Do the Impossible (1 AP)**
 
@@ -248,7 +254,9 @@ That cost is **yours to narrate**. Examples:
 
 **When to use this:** When you want to be the action hero. When you want that cinematic moment. When the story *needs* the impossible attempt, even if it might fail.
 
-**Example:** Zahra is pinned by enemy fire. She wants to grab, against all odds, a pendant off a table across the room without getting shot. The situation is hopeless, but she spends 1 AP to attempt the impossible. She rolls against the Oracle. Success? She gets the pendant, but she takes a hit (condition tag: *Bleeding*). Failure? She doesn't get the pendant and gets hit worse (condition tag: *Wounded*). Either way, the attempt itself carries cost.
+##### 📌 Example:
+
+> Zahra is pinned by enemy fire. She wants to grab, against all odds, a pendant off a table across the room without getting shot. The situation is hopeless, but she spends 1 AP to attempt the impossible. She rolls against the Oracle. Success? She gets the pendant, but she takes a hit (condition tag: *Bleeding*). Failure? She doesn't get the pendant and gets hit worse (condition tag: *Wounded*). Either way, the attempt itself carries cost.
 
 ### Push Yourself: Recovery Once Per Adventure
 
@@ -290,61 +298,61 @@ That's the tension: choosing when to go all-in and what you're willing to sacrif
 
 ### Examples: Spending Action Points in Play
 
-#### **Example 1: The Heist Infiltration**
+##### 📌 Example 1: The Heist Infiltration
 
-Zahra is sneaking through a corporate facility. She's made it three rooms in without triggering an alarm. Now she's at the main server room, but there's a guard checkpoint between her and the door.
-
-She asks the Oracle: *"Can I slip past the guard unnoticed?"*
-
-**Roll:** Chance die (3), Risk die (4). Result: "No" (Risk is higher).
-
-She doesn't like this. The mission depends on reaching the server. She has three options:
-
-**Option 1 (Cancel Failure):** Spend 1 AP, reroll the same question.
-
-New roll: Chance die (5), Risk die (2). Result: "Yes" (she gets past).
-
-She moves forward, but she's used 1 of 3 AP.
-
-Or...
-
-**Option 2 (Do the Impossible):** Spend 1 AP, describe something wild.
-
+> Zahra is sneaking through a corporate facility. She's made it three rooms in without triggering an alarm. Now she's at the main server room, but there's a guard checkpoint between her and the door.
+>
+> She asks the Oracle: *"Can I slip past the guard unnoticed?"*
+>
+> **Roll:** Chance die (3), Risk die (4). Result: "No" (Risk is higher).
+>
+> She doesn't like this. The mission depends on reaching the server. She has three options:
+>
+> **Option 1 (Cancel Failure):** Spend 1 AP, reroll the same question.
+>
+> New roll: Chance die (5), Risk die (2). Result: "Yes" (she gets past).
+>
+> She moves forward, but she's used 1 of 3 AP.
+>
+> Or...
+>
+> **Option 2 (Do the Impossible):** Spend 1 AP, describe something wild.
+>
 > "I wait until the guard is distracted, then I run straight at him, vault over his desk, and do a forward roll into the server room while he's still processing what's happening."
+>
+> She rolls: Chance (3), Risk (2). Result: "Yes, but..." (Chance is higher and both dice are 3 or lower: she succeeds, but the guard sees her; consequence).
+>
+> Then she spends 1 AP to avoid the consequence: the guard's radio is broken, or he hesitates, or something else prevents the alarm. She's in the server room, clean, but she's used 2 AP and a consequence-avoidance.
 
-She rolls: Chance (3), Risk (2). Result: "Yes, but..." (Chance is higher and both dice are 3 or lower: she succeeds, but the guard sees her; consequence).
+##### 📌 Example 2: A Duel Gone Wrong
 
-Then she spends 1 AP to avoid the consequence: the guard's radio is broken, or he hesitates, or something else prevents the alarm. She's in the server room, clean, but she's used 2 AP and a consequence-avoidance.
+> Zahra is fighting a skilled opponent. They've traded blows for several rounds. Zahra's hurt (has taken Luck damage), and her opponent still looks strong.
+>
+> She's on her third round of the fight. She has only 1 AP left (she spent 2 in earlier moments). Her opponent is winding up a serious blow, and her next question is whether she can get clear of it.
+>
+> She could accept it: take the Luck loss, and keep fighting. Or she could get creative:
+>
+> **Option (Do the Impossible, then Push Yourself):** *"I throw sand in his eyes, grab the chandelier above us, and swing across the room while he's blinded, getting distance and repositioning."*
+>
+> She spends her last AP to Do the Impossible and asks: *"Do I blind him and swing clear?"* She rolls: Chance (4), Risk (5). Result: "No, and..." (Risk is higher and both dice are 4 or higher: not only does it fail, but he anticipates her move and closes the distance faster).
+>
+> She is out of AP, and the impossible attempt still costs her. She decides to trigger **Push Yourself**:
+>
+> She chooses **Escalate the Situation:** His reinforcements arrive just as her distraction fails. Now she's facing three opponents instead of one.
+>
+> She resets to 3 AP, but the fight just became a lot harder.
 
-#### **Example 2: A Duel Gone Wrong**
+##### 📌 Example 3: A Chase
 
-Zahra is fighting a skilled opponent. They've traded blows for several rounds. Zahra's hurt (has taken Luck damage), and her opponent still looks strong.
-
-She's on her third round of the fight. She has only 1 AP left (she spent 2 in earlier moments). Her opponent is winding up a serious blow, and her next question is whether she can get clear of it.
-
-She could accept it: take the Luck loss, and keep fighting. Or she could get creative:
-
-**Option (Do the Impossible, then Push Yourself):** *"I throw sand in his eyes, grab the chandelier above us, and swing across the room while he's blinded, getting distance and repositioning."*
-
-She spends her last AP to Do the Impossible and asks: *"Do I blind him and swing clear?"* She rolls: Chance (4), Risk (5). Result: "No, and..." (Risk is higher and both dice are 4 or higher: not only does it fail, but he anticipates her move and closes the distance faster).
-
-She is out of AP, and the impossible attempt still costs her. She decides to trigger **Push Yourself**:
-
-She chooses **Escalate the Situation:** His reinforcements arrive just as her distraction fails. Now she's facing three opponents instead of one.
-
-She resets to 3 AP, but the fight just became a lot harder.
-
-#### **Example 3: A Chase**
-
-Zahra is fleeing on foot through a crowded market. An enemy is chasing her. She has 2 AP remaining.
-
-She sees an opportunity: a rope hanging from a canopy, a vendor's stall to jump over, a fountain to run through. She wants to attempt a cinematic escape, something that will look cool and might give her distance.
-
-She describes a stunt: *"I grab the rope, swing over the vendor stall, and drop behind the fountain. The angle means he loses sight of me for a moment."*
-
-Oracle roll for the stunt: Chance (4), Risk (4). Doubles: "Yes, but..." and +1 to the Twist Counter (she does it, but she lands hard; consequence: minor injury).
-
-She could accept the consequence, or spend 1 AP to avoid it. She spends 1 AP (now at 1 AP remaining). She's further ahead, no injury, but her AP is almost gone.
+> Zahra is fleeing on foot through a crowded market. An enemy is chasing her. She has 2 AP remaining.
+>
+> She sees an opportunity: a rope hanging from a canopy, a vendor's stall to jump over, a fountain to run through. She wants to attempt a cinematic escape, something that will look cool and might give her distance.
+>
+> She describes a stunt: *"I grab the rope, swing over the vendor stall, and drop behind the fountain. The angle means he loses sight of me for a moment."*
+>
+> Oracle roll for the stunt: Chance (4), Risk (4). Doubles: "Yes, but..." and +1 to the Twist Counter (she does it, but she lands hard; consequence: minor injury).
+>
+> She could accept the consequence, or spend 1 AP to avoid it. She spends 1 AP (now at 1 AP remaining). She's further ahead, no injury, but her AP is almost gone.
 
 ### Action Points: Quick Reference
 
@@ -404,7 +412,9 @@ Oracle rolls. You get a yes/no (with modifiers). Scene resolved. Move on.
 
 **When to use:** The conflict isn't the focus of the scene. You're more interested in the consequence than the action itself. You want to move the story forward without dwelling on combat mechanics. The conflict is brief or one-sided.
 
-**Example:** Zahra is cornered by three guards. She doesn't want a drawn-out fight. She asks: *"Can I intimidate them into standing down?"* Oracle says "No, but..." They don't back off, but one of them hesitates, creating an opening. She runs. Conflict done in one roll.
+##### 📌 Example:
+
+> Zahra is cornered by three guards. She doesn't want a drawn-out fight. She asks: *"Can I intimidate them into standing down?"* Oracle says "No, but..." They don't back off, but one of them hesitates, creating an opening. She runs. Conflict done in one roll.
 
 #### **Method 2: Action-by-Action (Moderate Detail)**
 
@@ -414,13 +424,13 @@ You describe what you do. You roll. The Oracle answers. Your opponent (or circum
 
 **When to use:** The conflict is important but not prolonged. You want to see how it unfolds, action by action. There's uncertainty and tension, but you're not tracking every hit or injury.
 
-**Example:**
+##### 📌 Example:
 
-*"I try to disarm the guard."* Oracle: Yes, but... (I disarm him, but he shouts for backup)
-
-*"I kick him toward the stairs."* Oracle: No, but... (He resists, but I gain position)
-
-*"I move toward the exit."* Oracle: Yes, and... (I reach the door, and the corridor beyond is clear all the way to the stairwell)
+> *"I try to disarm the guard."* Oracle: Yes, but... (I disarm him, but he shouts for backup)
+>
+> *"I kick him toward the stairs."* Oracle: No, but... (He resists, but I gain position)
+>
+> *"I move toward the exit."* Oracle: Yes, and... (I reach the door, and the corridor beyond is clear all the way to the stairwell)
 
 Each action is a question. Each roll informs the next. The scene unfolds dynamically.
 
@@ -453,15 +463,17 @@ The Twist Counter does not apply during Harm & Luck conflicts: doubles still rea
 
 **When NOT to use:** The fight is obviously one-sided. The scene doesn't need prolonged tension.
 
-**Example:** Zahra vs. a skilled rival in a proper duel.
+##### 📌 Example:
 
-Zahra: 6 Luck / Rival: 6 Luck
-
-*"Do I land a solid hit?"* Oracle: Yes, but... (I hit, but he anticipated and counters) → Zahra deals 1 damage (Rival now 5)
-
-*"Do I block his counterattack?"* Oracle: No, and... (he hits hard and presses his advantage) → Zahra takes 3 damage (Zahra now 3)
-
-The fight escalates. Every round, Luck ticks down. The tension builds because both sides are getting hurt.
+> Zahra vs. a skilled rival in a proper duel.
+>
+> Zahra: 6 Luck / Rival: 6 Luck
+>
+> *"Do I land a solid hit?"* Oracle: Yes, but... (I hit, but he anticipated and counters) → Zahra deals 1 damage (Rival now 5)
+>
+> *"Do I block his counterattack?"* Oracle: No, and... (he hits hard and presses his advantage) → Zahra takes 3 damage (Zahra now 3)
+>
+> The fight escalates. Every round, Luck ticks down. The tension builds because both sides are getting hurt.
 
 #### **Method 4: Stunt-Based (Cinematic, Oracle-Driven)**
 
@@ -481,12 +493,14 @@ Start with **action-by-action** questions to build tension. Once a clear threat 
 
 **When to use:** Extended, complex conflicts with multiple phases. The conflict has natural stages (chase, fight, escape) that each need different resolution styles.
 
-**Example:** Zahra infiltrates a building, gets spotted, runs, gets chased, fights her pursuers, and attempts a desperate escape.
+##### 📌 Example:
 
-1. Infiltration = action-by-action
-2. Chase = simple oracle questions + stunt (the jump)
-3. Fight = Harm & Luck tracking
-4. Escape = stunt attempt
+> Zahra infiltrates a building, gets spotted, runs, gets chased, fights her pursuers, and attempts a desperate escape.
+>
+> 1. Infiltration = action-by-action
+> 2. Chase = simple oracle questions + stunt (the jump)
+> 3. Fight = Harm & Luck tracking
+> 4. Escape = stunt attempt
 
 Each phase uses the method that fits.
 
@@ -845,7 +859,9 @@ You have **3 Action Points** during a chase, just like any conflict. Because cha
 
 **Push Yourself** mid-chase to recover AP if the situation escalates.
 
-Example: Zahra is down to 1 AP. The Oracle says she's being cornered. She pushes herself (Escalate the Situation): *"More guards arrive, but I get 3 AP back to attempt one more desperate escape."*
+##### 📌 Example:
+
+> Zahra is down to 1 AP. The Oracle says she's being cornered. She pushes herself (Escalate the Situation): *"More guards arrive, but I get 3 AP back to attempt one more desperate escape."*
 
 ### Optional: Loose Distance Tracking
 
@@ -968,23 +984,25 @@ At the start of each scene, establish the intensity from the Scene Transition, a
 
 An **action arc** is a sequence of related scenes building toward a confrontation.
 
-Example: Zahra's infiltration of the facility
+##### 📌 Example:
 
-The intensity of each scene below comes from its Scene Transition roll and from what the fiction is pressing on.
-
-**Scene 1 (Setup):** Zahra approaches the building. [Low momentum]
-
-**Scene 2 (Inciting Incident):** She's spotted by a patrol. [Medium momentum]
-
-**Scene 3 (Escalation):** Chase through the facility. [High momentum]
-
-**Scene 4 (Escalation):** She fights guards to reach the server room. [High momentum]
-
-**Scene 5 (Climax):** Final confrontation with the facility director. [High momentum]
-
-**Scene 6 (Resolution):** Zahra escapes with the data. [Momentum falls]
-
-**Scene 7 (Decompression):** She meets her contact and processes what happened. [Low momentum, sets up next arc]
+> Zahra's infiltration of the facility
+>
+> The intensity of each scene below comes from its Scene Transition roll and from what the fiction is pressing on.
+>
+> **Scene 1 (Setup):** Zahra approaches the building. [Low momentum]
+>
+> **Scene 2 (Inciting Incident):** She's spotted by a patrol. [Medium momentum]
+>
+> **Scene 3 (Escalation):** Chase through the facility. [High momentum]
+>
+> **Scene 4 (Escalation):** She fights guards to reach the server room. [High momentum]
+>
+> **Scene 5 (Climax):** Final confrontation with the facility director. [High momentum]
+>
+> **Scene 6 (Resolution):** Zahra escapes with the data. [Momentum falls]
+>
+> **Scene 7 (Decompression):** She meets her contact and processes what happened. [Low momentum, sets up next arc]
 
 Each scene builds on the last. Momentum rises, peaks, and falls naturally. If the Scene Transition gives you a Quiet Scene in the middle of the escalation, take it: the pressure lifts for a moment, and the next Dramatic Scene hits harder.
 
@@ -1430,50 +1448,50 @@ Exploration         Moderate stakes      Life-or-death situations
 | No          | Take 2                   |
 | No, and...  | Take 3                   |
 
-### Example: Full Action Scene
+### 📌 Example: Full Action Scene
 
 **Scene:** Zahra infiltrates a facility to steal a data drive. She's spotted.
 
 **Conflict Type Chosen:** Hybrid (infiltration → chase → fight → escape)
 
-#### **Phase 1: Infiltration (Action-by-Action)**
+#### Phase 1: Infiltration (Action-by-Action)
 
-*"Can I slip past the guard unnoticed?"*
-Oracle: Yes, but... (I pass, but he gets a radio call that makes him check the door)
+> *"Can I slip past the guard unnoticed?"*
+> Oracle: Yes, but... (I pass, but he gets a radio call that makes him check the door)
+>
+> *"Can I hide before he looks?"*
+> Oracle: No, but... (He sees me, but I'm already running)
 
-*"Can I hide before he looks?"*
-Oracle: No, but... (He sees me, but I'm already running)
+#### Phase 2: Chase (Lightweight)
 
-#### **Phase 2: Chase (Lightweight)**
+> *"Can I use the hallways to lose him?"*
+> Oracle: Yes, and... (I get distance AND I spot the data room)
+>
+> *"Do I get clear before reinforcements cut me off?"*
+> Oracle: Yes, but... (I get clear, but alarms start blaring)
+>
+> *"Can I reach the data room and escape?"*
+> Oracle: Yes, but... (I grab the drive, but guards are behind me)
 
-*"Can I use the hallways to lose him?"*
-Oracle: Yes, and... (I get distance AND I spot the data room)
+#### Phase 3: Fight (Harm & Luck)
 
-*"Do I get clear before reinforcements cut me off?"*
-Oracle: Yes, but... (I get clear, but alarms start blaring)
+> Zahra (6 Luck) vs. Two Guards (treated as one unit, 6 Luck shared)
+>
+> *"Do I attack while they're not expecting it?"*
+> Oracle: Yes, and... → Zahra deals 3 damage (Guards: 3 Luck left)
+>
+> *"Do I slip their tackle?"*
+> Oracle: No → Zahra takes 2 damage (Zahra: 4 Luck)
+>
+> Zahra needs to break past them entirely, not just land a hit, but vault completely through two trained guards while carrying a data drive. That's not plausible through skill alone: she spends 1 AP (Do the Impossible) and describes a Stunt: *"I plant my foot on the nearer guard's knee, use him as a springboard, flip over both of them, and land running."*
+> Oracle: Yes, but... (she clears them, but takes a hit on the way through)
+> AP narrative cost: Zahra gains the condition tag *Wounded*.
+> She accepts both the consequence and the cost; she's through, but bleeding. Breaking past them ends the fight as a withdrawal under the core rules: she leaves before either side reaches 0 Luck, and the price is the wound and two guards who now know her face.
 
-*"Can I reach the data room and escape?"*
-Oracle: Yes, but... (I grab the drive, but guards are behind me)
+#### Phase 4: Escape (Single Question)
 
-#### **Phase 3: Fight (Harm & Luck)**
-
-Zahra (6 Luck) vs. Two Guards (treated as one unit, 6 Luck shared)
-
-*"Do I attack while they're not expecting it?"*
-Oracle: Yes, and... → Zahra deals 3 damage (Guards: 3 Luck left)
-
-*"Do I slip their tackle?"*
-Oracle: No → Zahra takes 2 damage (Zahra: 4 Luck)
-
-Zahra needs to break past them entirely, not just land a hit, but vault completely through two trained guards while carrying a data drive. That's not plausible through skill alone: she spends 1 AP (Do the Impossible) and describes a Stunt: *"I plant my foot on the nearer guard's knee, use him as a springboard, flip over both of them, and land running."*
-Oracle: Yes, but... (she clears them, but takes a hit on the way through)
-AP narrative cost: Zahra gains the condition tag *Wounded*.
-She accepts both the consequence and the cost; she's through, but bleeding. Breaking past them ends the fight as a withdrawal under the core rules: she leaves before either side reaches 0 Luck, and the price is the wound and two guards who now know her face.
-
-#### **Phase 4: Escape (Single Question)**
-
-*"Do I make it out with the drive?"*
-Oracle: Yes → Zahra escapes with the objective
+> *"Do I make it out with the drive?"*
+> Oracle: Yes → Zahra escapes with the objective
 
 **Scene Complete.** The goal is resolved, so the scene closes. Zahra notes the outcome and rolls the Scene Transition: a Quiet Scene would give her the recovery she needs; a Dramatic Scene means the facility's response follows her out.
 
