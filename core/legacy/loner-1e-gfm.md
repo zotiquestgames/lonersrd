@@ -1,6 +1,6 @@
 # Loner - Core Rules 1st Edition (Legacy)
 Roberto Bisceglie
-2026-12-04
+2026-12-05
 
 # Loner (1st Edition)
 

@@ -1,6 +1,6 @@
 # Loner 4e: Core Rules
 Roberto Bisceglie
-2026-12-04
+2026-12-05
 
 # Loner 4e: Core Rules
 

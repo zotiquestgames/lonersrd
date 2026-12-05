@@ -1,6 +1,6 @@
 # Loner: Character Builder’s Guide
 Roberto Bisceglie
-2026-12-04
+2026-12-05
 
 # Loner: Character Builder’s Guide
 
