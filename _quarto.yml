@@ -55,7 +55,6 @@ format:
       dark:  [darkly, assets/custom.scss]
     toc: true
     toc-depth: 3
-    include-in-header: assets/fonts.html
     include-after-body: assets/format-links-top.html
     format-links:
       - format: typst

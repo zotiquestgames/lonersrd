@@ -1,5 +1,9 @@
 /*-- scss:defaults --*/
 
+// No web fonts from Google: the Bootswatch themes (materia, darkly) import
+// Roboto and Lato from fonts.googleapis.com unless this is false.
+$web-font-path: false;
+
 // Trade dress fonts (mirror typst-template.typ)
 $font-family-sans-serif: "Raleway", sans-serif;
 $font-family-base:        "Montserrat", sans-serif;
@@ -27,6 +31,59 @@ $link-color:         #a24f00;
 $link-hover-color:   #6f000b;
 
 /*-- scss:rules --*/
+
+// Self-hosted web fonts (GDPR: no requests to Google Fonts or other font
+// CDNs). Paths are relative to the project root: Quarto copies the fonts next
+// to the compiled Bootstrap stylesheet in site_libs/bootstrap/.
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/fonts/web/montserrat-var.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("assets/fonts/web/montserrat-italic-var.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/web/raleway-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/web/raleway-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/web/raleway-800.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("assets/fonts/web/raleway-900.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Takota";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/web/takota.woff2") format("woff2");
+}
 
 // Loner design-system tokens (brand palette + spacing scale), scoped as
 // CSS custom properties so they layer over either Bootstrap theme
