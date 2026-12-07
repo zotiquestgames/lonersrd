@@ -1,6 +1,6 @@
 # Loner: Celtic Fantasy
 Roberto Bisceglie
-2026-12-05
+2026-12-07
 
 # Loner: Celtic Fantasy
 

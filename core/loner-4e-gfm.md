@@ -1,6 +1,6 @@
 # Loner 4e: Core Rules
 Roberto Bisceglie
-2026-12-05
+2026-12-07
 
 # Loner 4e: Core Rules
 
@@ -69,6 +69,11 @@ uncertainty where you might otherwise just decide the answer yourself.
 
 *Loner* is built for solo play, but its mechanics extend naturally to
 small groups.
+
+**For two players**, see ***Loner: Duet***, a standalone version of
+*Loner* designed for exactly two: a Game Master and one player, or two
+players without a Game Master. It keeps the same dice, Tags, and Oracle,
+and adds rules for a story about a pair.
 
 **Without a Game Master**, each player runs their own Protagonist and
 consults the Oracle for their own actions. The player who asks the

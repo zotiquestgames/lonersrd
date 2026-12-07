@@ -1,6 +1,6 @@
 # Loner: Kwaidan!
 Roberto Bisceglie
-2026-12-05
+2026-12-07
 
 # Loner: Kwaidan!
 

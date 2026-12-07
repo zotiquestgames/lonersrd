@@ -1,6 +1,6 @@
 # Loner: Urban Fantasy
 Roberto Bisceglie
-2026-12-05
+2026-12-07
 
 # Loner: Urban Fantasy
 
