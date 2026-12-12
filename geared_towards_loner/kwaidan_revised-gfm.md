@@ -1,6 +1,6 @@
 # Loner: Kwaidan!
 Roberto Bisceglie
-2026-12-07
+2026-12-12
 
 # Loner: Kwaidan!
 
@@ -90,12 +90,12 @@ in full awareness of your boundaries.
 
 ### Minimum Requirements
 
-To play *\[Product Name\]* you will need: - **4 six sided dice** (also
+To play *Loner: Kwaidan!* you will need: - **4 six sided dice** (also
 known as d6s): two pairs of different colors - **Paper and writing
 tools**: at least a sheet of scrap paper and and pencil, but index cards
 or sticky notes are a fine addition - **Character sheet**: you may use
 the provided sheet at the back or a simple index card. - **Notebook**:
-*\[Product Name\]* is not a solo journaling game, you can easily play it
+*Loner: Kwaidan!* is not a solo journaling game, you can easily play it
 in the “theater of mind”. But you can keep track of you game if you feel
 the need!
 
@@ -329,7 +329,7 @@ past, or will your story become another whispered legend?
 
 ## Rules
 
-*\[Product Name\]* is a minimalist Solo Role Playing Game designed to be
+*Loner: Kwaidan!* is a minimalist Solo Role Playing Game designed to be
 played with only one character (the Protagonist). You’ll guide them
 through the story that will unravel during the game, asking closed
 questions to an Oracle which will help you overturn your expectations.
@@ -338,11 +338,11 @@ Every now and then you will be surprised with an unexpected twist!
 
 ### Keep The Action In Motion
 
-A game in *\[Product Name\]* is a succession of scenes. A scene is a
-unit of time in which a certain action takes place in pursuit of a
-certain short-term goal.
+A game in *Loner: Kwaidan!* is a succession of scenes. A scene is a unit
+of time in which a certain action takes place in pursuit of a certain
+short-term goal.
 
-In *\[Product Name\]* at each scene: 1. **Identify what you expect from
+In *Loner: Kwaidan!* at each scene: 1. **Identify what you expect from
 the scene**. Compared to traits, goal, and motivation determine the
 Protagonist’s action. What might be the reaction of the game world? 2.
 **Test your expectations**. When you are uncertain (or overconfident)

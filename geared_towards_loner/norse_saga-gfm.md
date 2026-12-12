@@ -1,6 +1,6 @@
 # Loner: Norse Saga
 Roberto Bisceglie
-2026-12-07
+2026-12-12
 
 # Loner: Norse Saga
 
