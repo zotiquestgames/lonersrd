@@ -772,6 +772,8 @@ A Twist is a development that changes something larger than the current action: 
 
 The **Twist Counter** tracks rising tension. Every time you roll doubles, add 1. When the counter reaches 3, a Twist occurs: roll 2d6 on the table below and reset the counter to 0. Roll one die for the **Subject** column and one die for the **Action** column; combine the two results into a single beat.
 
+The counter carries over from scene to scene and session to session. It resets only when a Twist fires or when the adventure ends.
+
 If the counter is below 3 when doubles appear, treat the result as "Yes, but..." as normal.
 
 | D6 | **Subject**        | **Action**            |
