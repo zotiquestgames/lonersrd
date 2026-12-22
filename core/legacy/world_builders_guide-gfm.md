@@ -1,6 +1,6 @@
 # Loner: World Builder’s Guide
 Roberto Bisceglie
-2026-12-12
+2026-12-22
 
 # Loner: World Builder’s Guide
 

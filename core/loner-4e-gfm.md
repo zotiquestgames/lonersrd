@@ -1,6 +1,6 @@
 # Loner 4e: Core Rules
 Roberto Bisceglie
-2026-12-12
+2026-12-22
 
 # Loner 4e: Core Rules
 
@@ -1187,6 +1187,9 @@ doubles, add 1. When the counter reaches 3, a Twist occurs: roll 2d6 on
 the table below and reset the counter to 0. Roll one die for the
 **Subject** column and one die for the **Action** column; combine the
 two results into a single beat.
+
+The counter carries over from scene to scene and session to session. It
+resets only when a Twist fires or when the adventure ends.
 
 If the counter is below 3 when doubles appear, treat the result as “Yes,
 but…” as normal.

@@ -1,6 +1,6 @@
 # Loner - Core Rules 3rd Edition
 Roberto Bisceglie
-2026-12-12
+2026-12-22
 
 # Loner - Core Rules 3rd Edition
 

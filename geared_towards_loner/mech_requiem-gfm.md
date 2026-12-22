@@ -1,6 +1,6 @@
 # Loner: Mech Requiem
 Roberto Bisceglie
-2026-12-12
+2026-12-22
 
 # Introduction
 
