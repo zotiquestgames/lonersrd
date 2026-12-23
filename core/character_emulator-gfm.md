@@ -1,6 +1,6 @@
 # Loner 4e: Character Emulator
 Roberto Bisceglie
-2026-12-22
+2026-12-23
 
 # Loner 4e: Character Emulator
 
@@ -34,8 +34,6 @@ whenever the fiction asks for it. Both can run in the same session.
 **A cast-building exercise.** Nothing here asks for prep. Every tool
 triggers in the moment, when an NPC’s words or actions are uncertain.
 Quick-Build exists for the NPCs you didn’t see coming.
-
-
 
 **A mandate to roll for every NPC.** Loner runs on judgment first and
 the Oracle where judgment runs out. Most NPCs in most scenes need no tag
@@ -284,8 +282,6 @@ well-informed, or friendly and wrong. *Secretly conflicted* grants
 neither: roll plain. When the dice come up equal, the side they hide
 shows in what they say or do, on top of the *Yes, but…*.
 
-
-
 A roll of 53 is *Eager to please, believes something false*: friendly,
 helpful, and confidently pointing the Protagonist in the wrong
 direction. A roll of 42 is *Cautiously helpful, knows a fragment*:
@@ -340,6 +336,8 @@ apply as in any roll, and opposing tags cancel as usual. A *Trusted
 Informant* relationship tag on the Protagonist’s sheet cancels a *Wary*
 Disposition on the NPC, and that is the correct result: trust earned
 earlier is paying for caution now.
+
+
 
 | Result | The NPC… |
 |----|----|
@@ -474,6 +472,8 @@ everything else that is true: the NPC’s Concept, a condition on them,
 the state of the scene, the position the Protagonist has put them in. A
 captain with his target pinned down has Advantage. A captain whose squad
 just scattered has Disadvantage. With nothing relevant, roll plain.
+
+
 
 | Result | The NPC… |
 |----|----|
@@ -737,8 +737,6 @@ lands on their own tags. If it was about a Background group, it lands on
 the Group tag. *Someone else steps in* reads well there: a member steps
 out of the crowd, and is Foreground from the moment they act.
 
-
-
 **Someone else steps in, and the Cast List has a candidate**: check the
 Cast List before you invent a stranger. If an existing entry’s Agenda
 already points at this scene, that NPC steps in. Run their arrival as a
@@ -985,8 +983,6 @@ decision already made.
   state, *Low on Ammo* or *Recently Fed*, and let it drift with the
   situation.
 
-
-
 ### Western
 
 **Conversation and Character alternate scene by scene.** The negotiation
@@ -1071,6 +1067,8 @@ Roll the Scene Transition as usual.
 |----|----|----|----|----|----|
 | Reyes, Disgraced Officer | not rolled | Reclaim her position, now by finding who was on her floor | Openly hostile, knows the basics | none yet | Records floor. Called in the alarm. Saw Zahra’s face, doesn’t know what she was after |
 
+
+
 ### Cyberpunk Extraction
 
 Cyberpunk is where Conversation, Group Dynamics, and Factions as Actors
@@ -1084,8 +1082,6 @@ data. *Where*: a server closet in a building Solvane leases, three
 floors below a noodle bar. *Who*: her fixer, Doss, and whoever is
 working the night shift. *What*: get in, copy the directory, get out
 clean.
-
-
 
 **Cast check, Memory**: Doss already has a row. *Doss, Weary Informant.
 Agenda: Clear his debt to Solvane before they collect another way.
@@ -1133,8 +1129,6 @@ freezes, and Mireille finishes the copy.
 **Closing**: the goal is resolved. Mireille has the directory. The scene
 closes. Roll the Scene Transition as usual.
 
-
-
 **Faction Beat**: the scene hit Solvane directly, so it gets one.
 Concept: *Bloated Corporation*. Agenda: *Protect the Falsified Data*.
 “Does Solvane trace the breach to Mireille before her next scene?” A
@@ -1177,6 +1171,8 @@ Twist. Update the row when you notice it happened.
 **A Character result would hurt the Protagonist directly.** The result
 sets the attempt. The outcome is the Protagonist’s roll or a Conflict.
 
+
+
 **A Meanwhile scene and a Faction Beat fall on the same Scene
 Transition.** They are the same turn. Run Meanwhile, and use the Faction
 Beat for its first step if the power-holder is an organization. Don’t
@@ -1202,17 +1198,6 @@ rolling for the cat.
 2.  Does the scene turn on what one of them does? No: Background (one
     Group tag). Yes: Foreground.
 
-**The Tools**
-
-| Tool | Needs | Question framed from | Yes means | Modified by |
-|----|----|----|----|----|
-| Conversation | Disposition | The Protagonist’s side | The Protagonist gets what they asked for | Disposition, Protagonist’s tags |
-| Character | Agenda | The NPC’s side | The NPC advances their Agenda | Concept, conditions, the scene. Never the Agenda |
-| Group tag, acted on | Group tag | The Protagonist’s side | The Protagonist gets what they want | Group tag, Protagonist’s tags |
-| Group tag, acting | Group tag | The group’s side | The group does what its tag points to | Circumstances. Never the Group tag |
-| Faction Beat | Concept, Agenda | The faction’s side | The faction advances its Agenda | Concept, what the last scene did to it |
-| How They Remember It | Last Seen | Neutral | The memory is accurate | Tags that color the memory |
-
 **Limits**
 
 - One roll per beat. A beat is a topic or a move.
@@ -1226,6 +1211,19 @@ rolling for the cat.
 **Twists**: equal dice always add 1 to the Counter. At 3, resolve the
 *Yes, but…*, then roll the Cast Twist table if the roll was about an
 NPC.
+
+
+
+**The Tools**
+
+| Tool | Needs | Question framed from | Yes means | Modified by |
+|----|----|----|----|----|
+| Conversation | Disposition | The Protagonist’s side | The Protagonist gets what they asked for | Disposition, Protagonist’s tags |
+| Character | Agenda | The NPC’s side | The NPC advances their Agenda | Concept, conditions, the scene. Never the Agenda |
+| Group tag, acted on | Group tag | The Protagonist’s side | The Protagonist gets what they want | Group tag, Protagonist’s tags |
+| Group tag, acting | Group tag | The group’s side | The group does what its tag points to | Circumstances. Never the Group tag |
+| Faction Beat | Concept, Agenda | The faction’s side | The faction advances its Agenda | Concept, what the last scene did to it |
+| How They Remember It | Last Seen | Neutral | The memory is accurate | Tags that color the memory |
 
 ------------------------------------------------------------------------
 
@@ -1248,7 +1246,7 @@ the row and keep it.
 
 Loner 4e: Character Emulator
 
-© 2026 Roberto Bisceglie
+© 2027 Roberto Bisceglie
 
 This work is licensed under the Creative Commons Attribution-ShareAlike
 4.0 International License. To view a copy of this license, visit

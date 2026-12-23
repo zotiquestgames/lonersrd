@@ -1,6 +1,6 @@
 # character_builders_guide
 Roberto Bisceglie
-2026-12-22
+2026-12-23
 
 ﻿# Loner 4e: Character Builder’s Guide
 

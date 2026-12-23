@@ -1,6 +1,6 @@
 # Loner: Steel & Sorcery
 Roberto Bisceglie
-2026-12-22
+2026-12-23
 
 # Loner: Steel & Sorcery
 
