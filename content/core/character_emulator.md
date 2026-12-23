@@ -18,8 +18,6 @@ Everything here runs on what you already have: tags, Advantage and Disadvantage,
 
 **A cast-building exercise.** Nothing here asks for prep. Every tool triggers in the moment, when an NPC's words or actions are uncertain. Quick-Build exists for the NPCs you didn't see coming.
 
-{{< pagebreak >}}
-
 **A mandate to roll for every NPC.** Loner runs on judgment first and the Oracle where judgment runs out. Most NPCs in most scenes need no tag and no roll. A door gets blocked, a clerk waves someone through, and the fiction has already said so. Reach for a tool when you catch yourself inventing a reaction that nothing established supports. If you roll for every NPC on screen, a rules-light game becomes a subsystem.
 
 **Mandatory.** Every tool in this book is optional, the same way Challenge Tracks, Leverage, and the Status Track are optional in the core rules. Use what a story needs and skip the rest.
@@ -215,8 +213,6 @@ Roll for the NPC you didn't plan for instead of freezing the scene. Three D66 ta
 
 The two halves do different jobs. **Stance modifies the roll**: it grants Advantage or Disadvantage like any tag. **Awareness shapes the answer**: it limits what a Yes can contain. An NPC can be hostile and well-informed, or friendly and wrong. *Secretly conflicted* grants neither: roll plain. When the dice come up equal, the side they hide shows in what they say or do, on top of the *Yes, but...*.
 
-{{< pagebreak >}}
-
 A roll of 53 is *Eager to please, believes something false*: friendly, helpful, and confidently pointing the Protagonist in the wrong direction. A roll of 42 is *Cautiously helpful, knows a fragment*: willing to talk, with little worth extracting.
 
 If a combination reads oddly, such as an *Idealistic Gatekeeper* whose Agenda is *Silence a witness*, treat it as source material to interpret. It is the same rule as the Inspiration Tables: read the result back into what the scene has already established.
@@ -240,6 +236,8 @@ The Oracle answers for the NPC, so you don't write both sides of the exchange. I
 **Resolve by beat, not by line.** A beat is a topic: a question asked, a request made, an attempt to get information, agreement, access, or a favor. Frame it as a closed question, oriented so that *Yes* is the outcome the Protagonist wants. Small talk, follow-ups, and restating the same request don't get new rolls. Stay in the beat until the topic changes.
 
 **Roll normally.** The Disposition grants Advantage when it supports the question and Disadvantage when it opposes it. The Protagonist's own tags apply as in any roll, and opposing tags cancel as usual. A *Trusted Informant* relationship tag on the Protagonist's sheet cancels a *Wary* Disposition on the NPC, and that is the correct result: trust earned earlier is paying for caution now.
+
+{{< pagebreak >}}
 
 | Result | The NPC... |
 |---|---|
@@ -334,6 +332,8 @@ This is for action mid-scene. Dialogue goes to Conversation. It is the second st
 **Procedure**: when the NPC's next move isn't obvious from what's established, frame a closed question from *their* side, oriented so that *Yes* means they advance their Agenda.
 
 **The Agenda frames the question. It does not modify the roll.** An Agenda always supports its own pursuit, so counting it would hand every NPC Advantage on every move. Advantage and Disadvantage come from everything else that is true: the NPC's Concept, a condition on them, the state of the scene, the position the Protagonist has put them in. A captain with his target pinned down has Advantage. A captain whose squad just scattered has Disadvantage. With nothing relevant, roll plain.
+
+{{< pagebreak >}}
 
 | Result | The NPC... |
 |---|---|
@@ -498,8 +498,6 @@ The Counter resets once the Twist resolves. Twist Intensity applies as in the co
 
 **In a group scene**: if the roll was about a Foreground NPC, the Twist lands on their own tags. If it was about a Background group, it lands on the Group tag. *Someone else steps in* reads well there: a member steps out of the crowd, and is Foreground from the moment they act.
 
-{{< pagebreak >}}
-
 **Someone else steps in, and the Cast List has a candidate**: check the Cast List before you invent a stranger. If an existing entry's Agenda already points at this scene, that NPC steps in. Run their arrival as a Character beat. Their Agenda can target the NPC already in the scene as easily as it targets the Protagonist.
 
 **A hidden Agenda surfaces, and promotion**: this result is often the clearest sign that an NPC has crossed the Promotion Rule threshold. Consider adding them to the Cast List on the spot.
@@ -637,8 +635,6 @@ The tools are genre-neutral. What shifts by genre is which tool carries the scen
 - Read **No, and...** literally more often than elsewhere. An NPC who backs off with nothing may not survive the week.
 - Give scavenger bands and raider packs a Group tag with a resource state, *Low on Ammo* or *Recently Fed*, and let it drift with the situation.
 
-{{< pagebreak >}}
-
 ### Western
 
 **Conversation and Character alternate scene by scene.** The negotiation is Conversation. The standoff after it is Character.
@@ -683,13 +679,13 @@ Some games are about running a procedure: a dungeon crawl, a mecha loadout. Dept
 |---|---|---|---|---|---|
 | Reyes, Disgraced Officer | not rolled | Reclaim her position, now by finding who was on her floor | Openly hostile, knows the basics | none yet | Records floor. Called in the alarm. Saw Zahra's face, doesn't know what she was after |
 
+{{< pagebreak >}}
+
 ### Cyberpunk Extraction
 
 Cyberpunk is where Conversation, Group Dynamics, and Factions as Actors do the most combined work, so this example uses all three, plus the two chapters the first example skipped: NPC Voice and NPC Memory & Continuity.
 
 **Framing**: Mireille Okafor needs root access to Solvane Dynamics' internal directory to prove that a mid-level executive falsified safety data. *Where*: a server closet in a building Solvane leases, three floors below a noodle bar. *Who*: her fixer, Doss, and whoever is working the night shift. *What*: get in, copy the directory, get out clean.
-
-{{< pagebreak >}}
 
 **Cast check, Memory**: Doss already has a row. *Doss, Weary Informant. Agenda: Clear his debt to Solvane before they collect another way. Disposition: Cautiously helpful. Relationship: Fixer Who Delivers. Last Seen: the Harbor job. Alarm tripped early, both got out, he lost his cut.* His version of the Harbor job matters tonight, so it gets a roll. "Does he remember it the way it happened?" No tag bears on it. Plain roll. No... Wrong. In his version, she tripped the alarm. He opens with it.
 
@@ -706,8 +702,6 @@ Cyberpunk is where Conversation, Group Dynamics, and Factions as Actors do the m
 **Cast Twist**: roll 6 and 6. *Someone else steps in, in a way nobody saw coming, them included.* Nothing on the Cast List points at this closet tonight, so it's a new face. A courier walks into the corridor, asks for Doss by name, and holds out an envelope with Solvane's collections seal on it. The courier did not expect a guard. Everyone freezes, and Mireille finishes the copy.
 
 **Closing**: the goal is resolved. Mireille has the directory. The scene closes. Roll the Scene Transition as usual.
-
-{{< pagebreak >}}
 
 **Faction Beat**: the scene hit Solvane directly, so it gets one. Concept: *Bloated Corporation*. Agenda: *Protect the Falsified Data*. "Does Solvane trace the breach to Mireille before her next scene?" A bloated corporation is slow, and that opposes the move. Disadvantage. No, but... It holds, but a sign of intent leaks: the badge log from Beat 1 is flagged for audit, and Doss's account is frozen pending a conversation. Mireille will find out when he calls her.
 
@@ -732,6 +726,8 @@ Short answers to the edge cases that come up once the tools are in use.
 
 **A Character result would hurt the Protagonist directly.** The result sets the attempt. The outcome is the Protagonist's roll or a Conflict.
 
+{{< pagebreak >}}
+
 **A Meanwhile scene and a Faction Beat fall on the same Scene Transition.** They are the same turn. Run Meanwhile, and use the Faction Beat for its first step if the power-holder is an organization. Don't run both.
 
 **The extra rolls are firing Twists too often.** Doubles come up on one roll in six, whatever the dice pool, so more rolls mean more Twists. If the pace is too hot, you are rolling for NPCs the fiction could have answered. Go back to the Triage.
@@ -747,6 +743,18 @@ Short answers to the edge cases that come up once the tools are in use.
 1. Can they change how this scene goes? No: Dressing.
 2. Does the scene turn on what one of them does? No: Background (one Group tag). Yes: Foreground.
 
+**Limits**
+
+- One roll per beat. A beat is a topic or a move.
+- One Voice result per NPC: reroll as the chapter allows, then keep it for good.
+- One Faction Beat per Scene Transition, at most.
+- One memory roll per reappearance, at most.
+- Rolls against the Protagonist stay player-facing. No tool here runs inside Harm & Luck.
+
+**Twists**: equal dice always add 1 to the Counter. At 3, resolve the *Yes, but...*, then roll the Cast Twist table if the roll was about an NPC.
+
+{{< pagebreak >}}
+
 **The Tools**
 
 | Tool | Needs | Question framed from | Yes means | Modified by |
@@ -757,16 +765,6 @@ Short answers to the edge cases that come up once the tools are in use.
 | Group tag, acting | Group tag | The group's side | The group does what its tag points to | Circumstances. Never the Group tag |
 | Faction Beat | Concept, Agenda | The faction's side | The faction advances its Agenda | Concept, what the last scene did to it |
 | How They Remember It | Last Seen | Neutral | The memory is accurate | Tags that color the memory |
-
-**Limits**
-
-- One roll per beat. A beat is a topic or a move.
-- One Voice result per NPC: reroll as the chapter allows, then keep it for good.
-- One Faction Beat per Scene Transition, at most.
-- One memory roll per reappearance, at most.
-- Rolls against the Protagonist stay player-facing. No tool here runs inside Harm & Luck.
-
-**Twists**: equal dice always add 1 to the Counter. At 3, resolve the *Yes, but...*, then roll the Cast Twist table if the roll was about an NPC.
 
 ---
 
@@ -787,6 +785,6 @@ A blank version of the table from The Cast List. Add a row when an NPC crosses t
 
 Loner 4e: Character Emulator
 
-© 2026 Roberto Bisceglie
+© 2027 Roberto Bisceglie
 
 This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
